@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Learn AI — Tool Finder</title>
+<title>Learn AI — AI Launcher</title>
 <meta name="description" content="19 short lessons on AI in plain English: assistants, prompts, skills, connectors, agents, AI teams and more.">
 <meta name="theme-color" content="#0A1633">
 <link rel="manifest" href="manifest.webmanifest">
@@ -49,11 +49,11 @@ body{padding-top:env(safe-area-inset-top)}
 .lab .btn.ghost{color:var(--paper)}.lab .eyebrow{color:var(--peach)}
 .nextrow{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin-top:28px}
 </style>
-</head>
+<link rel="stylesheet" href="horizon-pages.css"></head>
 <body class="light" style="background:var(--paper)">
 <div style="background:var(--navy)"><div class="wrap top">
-  <a class="logo" href="./"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="13" cy="13" r="9" fill="none" stroke="#EBAE7E" stroke-width="3"/><path d="m20 20 7 7" stroke="#E66C27" stroke-width="3" stroke-linecap="round"/></svg>Tool Finder</a>
-  <nav class="nav" aria-label="Main"><a href="./#make" style="color:var(--paper)">Make something</a><a href="learn.html" aria-current="page" style="color:var(--paper)">Learn</a><a href="classic.html#catalog" style="color:var(--paper)">Browse everything</a></nav>
+  <a class="logo" href="./"><svg viewBox="0 0 42 40" width="42" height="40" aria-hidden="true"><path d="M1 35L18 5H26L9 35Z" fill="#fe6935"/><path d="M13 35L26 12L40 35H31L26 26L21 35Z" fill="currentColor"/><circle cx="32" cy="6" r="3.5" fill="#fe6935"/></svg>AI Launcher</a>
+  <nav class="nav" aria-label="Main"><a href="original-home.html#make" style="color:var(--paper)">Make something</a><a href="learn.html" aria-current="page" style="color:var(--paper)">Learn</a><a href="classic.html#catalog" style="color:var(--paper)">Browse everything</a></nav>
 </div></div>
 <div class="stripe"></div>
 
@@ -69,7 +69,7 @@ body{padding-top:env(safe-area-inset-top)}
 </div>
 <footer class="foot" style="background:var(--navy)"><div class="wrap">Lessons are a plain-English starting point. Free plans change often; check each tool's site. <a href="classic.html">Classic site</a></div></footer>
 
-<script src="data.js"></script>
+<script src="launchpad/instruments.js"></script><script src="data.js"></script>
 <script>
 {
 const {lessons, esc, pic, store} = TF;
@@ -113,17 +113,17 @@ function lab() {
 function render() {
   const i = cur(); store.set('cur', i);
   const l = lessons[i];
-  document.title = l.t + ' — Learn AI — Tool Finder';
+  document.title = l.t + ' — Learn AI — AI Launcher';
   $('#lesson').innerHTML = `
     <p class="eyebrow">Lesson ${i + 1} of ${N} · ${esc(l.g)}</p>
     <h1 style="font-size:clamp(34px,4.6vw,52px);margin-bottom:10px">${esc(l.t)}</h1>
     <p class="lead" style="color:var(--blue)">${esc(l.plain)}</p>
     <div class="hero2">
-      <div class="vid"><div class="pic"><img src="img/lesson-${i + 1}.webp" alt="" loading="lazy" onerror="this.remove()"></div><span class="soon">${esc(l.min)} video coming soon</span></div>
+      ${TF.pic('lesson',i)}
       <div class="like"><b>Like this:</b>${esc(l.like)}<b style="margin-top:14px">Words to know</b>${esc(l.words)}</div>
     </div>
     ${l.builder ? lab() : `<section class="lab" style="margin-bottom:28px"><p class="eyebrow">Try it</p><p style="margin:0;font-size:18px">${esc(l.try)}</p></section>`}
-    <h2 style="font-size:26px;margin-bottom:12px">Best free tools for this lesson</h2>
+    <h2 style="font-size:26px;margin-bottom:12px">Tools for this lesson</h2>
     <div class="grid">${l.tools.map(t => `<a class="card" href="${esc(t[1])}" ${/^https?:/.test(t[1]) ? 'target="_blank" rel="noopener"' : ''} style="text-decoration:none;color:var(--navy)"><div class="body"><h3 style="font-size:19px">${esc(t[0])} →</h3><p class="muted" style="font-size:15px">${esc(t[2])}</p></div></a>`).join('')}</div>
     <div class="nextrow">
       ${i > 0 ? `<a class="btn ghost" href="#lesson-${i}">← ${esc(lessons[i - 1].t)}</a>` : '<span></span>'}

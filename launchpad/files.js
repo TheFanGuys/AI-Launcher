@@ -119,17 +119,11 @@ const fileBrowser = (() => {
     document.querySelectorAll('[data-save-file="'+id+'"]').forEach(b=>b.setAttribute('aria-pressed',String(saved.has(id))));
     $('#fi-count').textContent=saved.size;
     if(onlySaved){
-      if(detail.open)detail.addEventListener('close',refresh,{once:true});
+      if(detail.open)detail.addEventListener('close',()=>{if(view==='files')refresh()},{once:true});
       else refresh();
     }
   }
   document.addEventListener('click',e=>{
-    const menu=$('#fi-menu');
-    if(menu){
-      const expand=e.target.closest('#fi-menu')&&menu.getAttribute('aria-expanded')!=='true';
-      menu.setAttribute('aria-expanded',String(Boolean(expand)));
-      $('#nav').classList.toggle('fi-expanded',Boolean(expand));
-    }
     if(view!=='files')return;
     if(e.target===detail){
       const r=detail.getBoundingClientRect();
@@ -146,11 +140,5 @@ const fileBrowser = (() => {
       $('#file-search').value=query='';refresh();$('#file-search').focus();
     }
   });
-  document.addEventListener('keydown',e=>{
-    if(e.key==='Escape'&&$('#fi-menu')?.getAttribute('aria-expanded')==='true'){
-      $('#fi-menu').click();
-      $('#fi-menu').focus();
-    }
-  });
-  return {open};
+  return {open,show,bookmarks:()=>[...saved]};
 })();

@@ -1,0 +1,32 @@
+/* Reading and reference pages */
+:root{--navy:#0c121a;--blue:#223246;--blue2:#33485c;--slate:#91a8be;--peach:#ffb576;--orange:#ff773f;--paper:#faf7f0;--paper2:#efece5;--line:#d6d4cf;--mute:#b6c5d5;--mute2:#435668;--dusk:linear-gradient(140deg,#0c121a,#1f3b58 42%,#ac6460 75%,#ffa65b)}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.top .logo,.light .top .logo,.mast .brand{display:flex;align-items:center;gap:0;font:750 21px/1.2 Inter,system-ui,sans-serif;color:#fffaf0;letter-spacing:-.05em;white-space:nowrap}
+.top .logo svg,.mast .brand svg{width:38px;height:38px;flex:none;margin-right:8px}
+.top .nav a,.mast nav a{padding:10px 12px;border-radius:11px;white-space:nowrap}
+.top .nav a:hover,.top .nav a[aria-current=page],.mast nav a:hover{background:#253646;color:white}
+.top .nav .btn{color:#0c121a}
+.stripe{height:3px;background:linear-gradient(90deg,#ff7038,#ffbf80 25%,#c89185 48%,#273e56 80%,#0c121a)}
+h1,h2,h3{letter-spacing:-.04em}
+h1 em,h2 em{font-family:Georgia,serif;font-weight:400}
+.light .card,.lesson-cards>a,.paths>a,.light .pick,article.lesson{border-radius:18px;box-shadow:0 4px 0 #15223214,0 10px 24px #1421300c}
+a.card,.btn,.paths>a,.lesson-cards>a{transition:transform .24s,box-shadow .24s}
+@media(hover:hover){a.card:hover,.btn:hover,.paths>a:hover,.lesson-cards>a:hover{transform:translateY(-3px);box-shadow:0 5px 0 #1522321c,0 12px 25px #14213022}}
+:focus-visible{outline:3px solid #ee6c34;outline-offset:3px}
+@media(max-width:760px){
+ .wrap.top,.mast.wrap{display:block;padding-block:16px 10px}
+ .top .logo,.mast .brand{font-size:19px}
+ .top .nav,.mast nav{display:flex;flex-wrap:nowrap;overflow:auto;gap:0;margin:8px -8px 0;scrollbar-width:thin;justify-content:flex-start}
+ .top .nav a,.mast nav a{flex:none;font-size:13px;padding:10px 8px;min-height:42px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap.top,.mast.wrap{padding-top:14px;padding-bottom:14px}
+.wrap:not(.mast){padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.mast nav a:last-child{border-radius:12px}
+@media(max-width:760px){.mast nav a:not(:last-child){display:block}.wrap.top,.mast.wrap{padding-bottom:8px}}
+.pic.lesson-object{min-height:155px;background:linear-gradient(145deg,#fff4,transparent 80%),var(--tint);display:grid;place-items:center;box-shadow:inset 0 2px 4px #192b3c33}
+.lesson-object svg{width:66%;height:68%;max-height:175px;filter:drop-shadow(0 6px 2px #13253538);transition:transform .3s}
+.tile:hover .lesson-object svg{transform:translateY(-4px) rotate(-5deg)}
+.step-index{font:700 15px monospace;color:var(--peach);margin:20px 18px 0}
+.band{padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(40px,6vw,72px)}
+@media(max-width:700px){.tile .lesson-object{min-height:115px}}

@@ -121,6 +121,13 @@ window.TF.store = {
   get(k, d) { try { const v = localStorage.getItem('tf2-' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem('tf2-' + k, JSON.stringify(v)); } catch (e) {} }
 };
-/* image with gradient fallback: put files in v2/img/ with these names */
-window.TF.pic = (file, cap) => `<div class="pic"><img src="img/${file}" alt="" loading="lazy" onerror="this.remove()"><span class="cap">${window.TF.esc(cap)}</span></div>`;
+// The same illustrated controls connect the launcher to each project and lesson.
+window.TF.pic = (kind, index, input = false) => {
+ const outputs = {video:'video',design:'image',app:'build',voice:'voice',phone:'phone',computer:'local',team:'automation'};
+ const inputs = {video:'image',design:'writing',app:'writing',voice:'documents',phone:'phone',computer:'build',team:'business'};
+ const lessons = ['learn','writing','local','data','phone','business','image','video','music','writing','research','documents','learn','automation','automation','local','business','phone','build'];
+ const id = kind==='lesson' ? lessons[index] : (input ? inputs : outputs)[kind];
+ const tint = input ? '#abbed1' : ['#ff9564','#7ccfbe','#c4afe5','#efbc5f','#88bddf','#f2a29f','#88c9b9'][index%7];
+ return `<div class="pic lesson-object" style="--tint:${tint}">${instrument(id)}</div>`;
+};
 if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
