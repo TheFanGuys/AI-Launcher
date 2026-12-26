@@ -41,3 +41,7 @@ The site is plain HTML, JavaScript, JSON, and local images hosted on GitHub Page
 - `curated-additions.json` and `scripts/apply-curation.py` record reviewed additions.
 
 **Built for curious people who know what they want to do, even when they don't know what the tool is called.**
+
+## AI Launchpad
+
+The homepage now opens the task-first Launchpad. The original homepage, classic catalog, learning guides, and existing directory remain available. Launchpad includes 214 capabilities across 15 categories, 77 illustrated tools, 36 curated shelves, and 9,941 imported directory records. Pricing and published G2 review scores are dated snapshots; personal ratings and pins stay in the browser. The source data generators are in `scripts/launchpad`.
