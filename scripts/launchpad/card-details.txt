@@ -1,0 +1,306 @@
+# key|level 1 easy, 2 takes some learning, 3 technical|Pick it when...|Skip it when...|Starter to copy and paste (blank if it isn't a prompt tool)
+chat|1|you want one app that handles most things: questions, photos, files and pictures|you need every answer tied to a source; Perplexity is better there|Here are my rough notes: [paste notes]. Turn them into a clear one-page summary with a list of next steps. Ask me about anything missing before you start.
+claude|1|you have long documents, careful writing or an app you want built|you need finished pictures or video|Read this and tell me the three things that matter most, what's missing, and what I should do next: [paste or attach]
+gemini|1|you live in Gmail, Docs and Google Photos, or want to ask about a photo|you want to stay out of Google's world|Look at this photo and tell me what you see, what looks wrong, and what to check first.
+runway|2|you want real control over a shot, not just a lucky clip|you only need a quick fun effect; Pika is faster|Slow push in on the subject. Camera moves smoothly forward. Subject stays still. Warm late-afternoon light, light dust in the air.
+kling|1|you want people and objects to move naturally from one photo|you need to edit a longer video|The person walks forward at a natural pace and looks to the left. Camera follows at waist height. Realistic motion, no cuts.
+luma|1|you want a smooth camera move through a scene|you need readable text or a logo to stay perfect|Slow aerial glide over the desert at sunrise, long shadows, gentle forward motion.
+pika|1|you want a quick, playful effect for social|you need a serious, realistic shot|Turn this object into something made of melting chocolate, close-up, studio light.
+capcut|1|you're editing on a phone and want captions fast|you need fine color or sound work; use DaVinci Resolve|
+descript|1|you'd rather edit video by deleting words than cutting clips|your video has little or no talking|
+resolve|3|you want professional results without paying for an editor|you need something finished in ten minutes|
+firefly|1|you want to fix or extend a photo with Adobe's own models|you want the wildest artistic styles; try Midjourney|Extend this photo to a wide banner. Match the existing light, floor and background. Leave empty space on the right for text.
+ideogram|1|your picture has to include words that are spelled right|you need a real photo look with no text|Vintage metal sign that says "OPEN 24 HOURS" in bold cream letters on worn red paint, front view, plain wall behind.
+midjourney|2|looks matter most and you want strong style|you need exact edits or perfect text|Weathered workshop at dusk, one warm bulb over a wooden bench, tools on the wall, cinematic, deep shadows, 35mm photo
+canva|1|you need a flyer, slide or post that looks good fast|you need print-exact vector work|Create a one-page flyer for [business or event]. Bold headline, one photo, three short bullets, phone number at the bottom.
+photoroom|1|you need a clean product photo from your phone|you're editing people or complex scenes|Place this product on a plain light gray studio surface with a soft shadow.
+upscale|1|you have a small photo that needs to be bigger, and want it done privately|the photo is out of focus; upscaling can't bring back what isn't there|
+eleven|1|you want a voice that sounds like a real person|you need it free and offline; try Kokoro or Piper|Calm, confident narrator, medium pace: "Before you start, shut off the power and check that it is off. Then check again."
+adobepod|1|your recording has room echo or background noise|you're cleaning up music; this is built for voices|
+audacity|2|you want full control over sound for free|you want one-button results; try Auphonic|
+whisper|3|you have lots of recordings to turn into text privately|you don't want to use a command line; use TurboScribe|
+suno|1|you want a full song with singing in a couple of minutes|you need to edit individual instruments in depth|Upbeat southern rock about a long drive home after a hard week. Male vocal, gritty guitar, big singalong chorus.
+udio|2|you want to shape a song section by section|you need easy downloads; check what your plan allows first|Slow blues instrumental, tremolo guitar, brushed drums, late-night feel.
+replit|2|you want to build an app and have it running online in one place|you want to keep everything on your own computer|Build a phone-friendly checklist app. I can add items, tap to check them off, and it saves on my phone. Keep it simple and use large buttons.
+bolt|1|you want to see a working web app from one paragraph|the app has to be bulletproof from day one|Build a one-page site that compares three products side by side with photos, price and a pros and cons list.
+lovable|1|you want a good-looking web app with logins and saved data|you only need a plain web page|Build a job tracker. Each job has a customer, address, date, status and notes. Show today's jobs first.
+cursor|3|you already have code and want AI working inside it|you've never touched code; start with Lovable or Bolt|Explain what this project does in plain English, then list the three riskiest parts.
+v0|2|you want a sharp screen design you can turn into a real site|you need a full app with a database|A phone dashboard with a big number at the top, a simple weekly chart, and a list of recent jobs. Dark theme.
+github|3|you write code and want help as you type|you don't work with code|
+perplex|1|you want an answer with sources you can check|you want long creative writing|Compare [product A] and [product B] for [use]. Use official sources, show a table, and link every claim.
+notebook|1|you have manuals or papers and want answers only from them|you want general knowledge or web answers|Using only these files, answer this and show me the page each answer came from: [question]
+elicit|2|you want to know what studies actually found|your question isn't about research|What does the research say about [question]? List study type, number of people, and result.
+consensus|1|you want a quick read on whether studies agree|you need practical how-to advice|Does [thing] improve [result] in adults?
+scite|2|you want to see if later papers back up or dispute a study|you're not digging into research|
+semantic|2|you want free paper search with short summaries|you want a plain answer instead of papers|
+gamma|1|you need decent slides from an outline in minutes|you need strict company templates|Make a 6-slide pitch for [service]. Cover, problem, what we do, how it works, proof, contact. Short lines, big photos.
+deepl|1|you need a natural-sounding translation|the language isn't on its list|
+tesseract|3|you have many scans to read privately on your own computer|you have one page; just photograph it in ChatGPT or Gemini|
+ollama|3|you want private AI on your own computer or home server|you want a friendly app window; use LM Studio or Jan|
+lmstudio|2|you want private AI on a computer with a normal app|your computer is old or short on memory|
+pocket|2|you want AI on your phone with no signal|you expect ChatGPT quality; phone models are smaller|
+hugging|3|you're hunting for a specific free model|you just want to use AI, not pick models|
+comfy|3|you want total control over AI pictures on your own PC|you don't want to learn a node editor; try InvokeAI|
+mesh|1|you want a 3D object from words or a photo, with color|you need exact measurements; use Zoo or Onshape|A sturdy cartoon wrench standing upright on a round base, thick simple shapes, printable, no thin parts.
+tripo|1|you have a photo of an object and want it in 3D fast|you need a precise mechanical part|
+blender|3|you want free, serious 3D and are willing to learn|you need a quick simple shape; use Tinkercad|
+n8n|3|you want powerful automations you can host yourself|you want the easiest setup; use Zapier|
+make|2|you want to see your automation as a map of steps|you only need one simple link between two apps|
+zapier|1|you want two apps to talk with the least fuss|you run thousands of steps and cost matters|When I get an email with an attachment from [person], save the file to a Google Drive folder and text me.
+flowise|3|you want to build a document chatbot by connecting blocks|you just want to ask questions about files; use NotebookLM|
+dify|3|you're building an AI tool for other people to use|it's only for you|
+mermaid|2|you want a diagram you can change by editing text|you want to draw freehand|
+qgis|3|you need real map analysis for free|you just need pins on a map; use Google My Maps|
+map|3|you're building a custom map into a website|you want a finished map with no code|
+kaggle|2|you need a free dataset to practice on|you want answers, not raw data|
+colab|3|an AI wrote you some Python and you need somewhere to run it|you never want to see code|
+wolfram|1|you need math or unit conversions you can trust|your question is mostly words|convert 26 feet diameter at 60 rpm to tip speed in mph
+otter|1|you want live notes from talks and meetings on your phone|people haven't agreed to be recorded|
+adobe|1|you work with PDFs often and need signing, editing and forms|you do it once a year; try PDFgear free|
+calibre|2|you have ebooks in the wrong format|you only read in one store's app|
+figma|2|you're designing screens with other people|you want AI to do all the design; try Stitch|
+framer|2|you want a stylish website you can edit visually|you need a full web app|A one-page site for a small service business. Big photo at top, three services, a quote from a customer, and a contact button.
+heygen|1|you want a talking presenter without filming anyone|a real face matters to your audience|Friendly presenter, plain background: "Welcome. This short video covers the three checks to do before every job."
+synthesia|1|you make training videos often and need them consistent|you want one quick social clip|
+opust|1|you have a long video and want short clips from it|your video has no clear talking points|
+photopea|2|you know Photoshop basics and want it free in a browser|you want AI to do the edit for you|
+d-id|1|you want a photo or character to speak one short message|you need a full-length video|
+word|1|your work lives in Word, Outlook and Excel|you don't use Microsoft 365|Rewrite this update so it is short, polite and clear about what I need by Friday: [paste]
+grok|1|you want what people are posting about right now|you need carefully checked facts; verify the sources|What are people saying today about [topic]? Separate confirmed facts from claims and link sources.
+eraser|2|you need a technical diagram from a description|you want something artistic|Diagram: control panel feeds 6 fans on one communication line. Show the panel, a daisy chain, and an end resistor.
+napkin|1|you have a paragraph and want a clean graphic from it|you need a detailed wiring or floor diagram|Step 1: survey the site. Step 2: plan the layout. Step 3: install and test.
+guidde|1|you need to show someone how to use software|you're filming something in the real world|
+tts|3|you want offline speech on a small computer|you want the most natural voice|
+openweb|3|you want your own private chat site at home|you don't have a computer to leave running|
+pinpoint|2|you have a big pile of documents to search|you have one PDF; use ChatPDF|
+isolator|1|someone's voice is buried under noise|you want to keep the background sound|
+illustrator|3|you need logos and decals that scale to any size|you're editing photos; use Photoshop|
+elevenmusic|1|you already use ElevenLabs or want to change one section at a time|you want the biggest song community; that's Suno|30-second instrumental intro. Steady drums, clean electric guitar, confident and upbeat, ends on one strong hit.
+flowmusic|1|you want to talk a song into shape and get free daily tries|you need clear commercial rights; read the terms first|A slow blues song about an empty highway at night. Deep male voice, slide guitar, sparse drums.
+mureka|1|you want a second opinion next to Suno|you need help or lessons; the community is smaller|Country rock, female vocal, about coming home after months on the road. Strong chorus, acoustic verse.
+stableaudio|1|you need a loop, a bed or a sound effect|you want singing|Large industrial fan slowly spinning up in a big empty warehouse, low hum, realistic, 20 seconds
+soundraw|1|you need safe background music to fit a video length|you want lyrics|
+aiva|2|you want film-style music you can edit note by note|you want modern songs with vocals|
+mubert|1|you need long, steady background music|you want a song with a hook|Calm electronic, steady pulse, no vocals, good for working.
+loudly|1|you want several versions of an instrumental fast|you want full control over the mix|
+soundful|1|you like picking a template and getting a clean track|you want something unusual|
+boomy|1|you've never made music and want to play|you want polished results|
+acestep|3|you have a graphics card and want free songs made at home|you want it working in five minutes|
+musicgen|3|you want to try music AI in code|you want vocals or full songs|
+moises|1|you want to practice along with a song or pull it apart|you need studio-clean stems; compare with LALAL.AI|
+lalal|1|you need the cleanest vocal or instrument split|you do it a lot and want it free; try Ultimate Vocal Remover|
+uvr|2|you split songs often and want it free|you're on a phone|
+landr|1|your song is mixed and just needs to sound finished|the mix itself has problems|
+bandlab|1|you want to record and mix on your phone for free|you need a full studio on a computer|
+freesound|1|you need a real recorded sound, not a made-up one|you want something nobody has recorded|
+murf|1|you're putting a voiceover on slides or a training video|you want dramatic acting; try Hume or ElevenLabs|Clear, friendly trainer: "Today we'll cover three steps. Take your time and check each one."
+speechify|1|you'd rather listen than read|you need a voice file for a video|
+fishaudio|1|you want expressive voices at a lower cost|you want the simplest screen|
+cartesia|3|you're building something that talks back in real time|you only need a recorded voiceover|
+hume|2|the feeling in the voice matters|you want a plain narrator|Read this like a tired but proud foreman at the end of a long day: "That's the last one. Good work, everybody."
+wellsaid|1|a company needs steady, clean training narration|it's for personal use; the price is for business|
+resemble|2|you need a custom approved voice or want to check for fake audio|you just need a stock voice|
+chatterbox|3|you want free voices with emotion on your own PC|you don't want to install Python|
+kokoro|3|you want free offline voices on a modest computer|you want voice cloning|
+auphonic|1|your audio is too quiet, too loud or uneven|you need to cut and rearrange it|
+riverside|1|you're recording a guest who's somewhere else|you're recording alone in person|
+podcastle|1|you want to record and edit a podcast in one place|you already have an editor you like|
+cleanvoice|1|you say "um" a lot and want it gone|you want a natural, unpolished sound|
+krisp|1|you take calls in loud places|you're fixing an old recording; use Adobe Podcast|
+turboscribe|1|you have long recordings to turn into text|the recording has to stay on your own device|
+macwhisper|1|you have a Mac and want private transcripts|you don't have a Mac|
+whispercpp|3|you want fast offline transcripts on almost any computer|you want buttons, not commands|
+fireflies|1|you want every online meeting written up for you|your meetings are in person|
+fathom|1|you want free meeting recordings and summaries|you don't use video calls|
+granola|1|you like taking your own notes but want them cleaned up|you want a recording to play back|
+wispr|1|typing slows you down|you need it to work without internet|
+aistudio|2|you want to try Google's newest models and voices free|you want a simple everyday chat; use Gemini|Two people talk about [topic]. One explains, one asks simple questions. Keep it under one minute.
+flow|1|you want video with sound already in it|you need more than short clips|A worker flips a switch and a huge ceiling fan slowly begins to turn. Low hum builds. Wide shot, morning light through high windows.
+seedance|2|you want bold camera moves and several shots in a row|you want one simple sign-up; access varies|Camera circles the subject slowly at eye level, then rises overhead. Dramatic side light, realistic.
+hailuo|1|you want natural movement from a photo|you need clips without a watermark for free|She turns her head, smiles, and the wind moves her hair. Soft daylight, camera still.
+wan|1|you want a good free model you can also run at home|you want the most polished app|A dog runs along a dirt trail toward the camera, dust kicking up, golden light.
+higgsfield|1|you want movie-style camera moves without describing them|you want to save credits|
+pixverse|1|you want a trending effect for a short post|you need realism|
+vidu|1|the same character has to look the same in each clip|you don't have reference pictures|The character from the images walks into a workshop and waves. Keep the same clothes and face.
+ltx|3|you have a strong graphics card and want free video at home|you're on a phone or a light laptop|
+hunyuanvideo|3|you want top open video quality and have the hardware|your graphics card is small|
+metaai|1|you want free quick pictures and clips on your phone|you're making something private; check sharing settings|
+captions|1|you film yourself talking and want it polished|you're not on camera|
+invideo|1|you have a topic and want a finished video|you want to pick every clip yourself|Make a 45-second video for homeowners about [topic]. Friendly voice, simple words, captions on, end with a question.
+veed|1|you want subtitles and quick edits in a browser|you want free exports with no limits|
+kapwing|1|you need to resize or caption a clip quickly|you're making a long edit|
+clipchamp|1|you have Windows and want a free simple editor|you edit on an iPhone; use CapCut|
+kdenlive|2|you want a free editor with no account|you want AI to do the work|
+topaz|2|an old or blurry photo or video is worth saving|you only do this once; it's paid software|
+hyperframes|3|you use a coding assistant and want motion graphics|you've never used a coding assistant|
+leonardo|1|you want free daily credits and consistent characters|your pictures must stay private on the free plan|Friendly robot mechanic, round shapes, yellow and gray, same character in three poses, white background.
+flux|2|you want images that pass for photos|you want a simple free app|Photo of a brushed steel bracket on a concrete floor, soft window light from the left, shallow depth of field.
+krea|1|you want to sketch and watch it turn into a picture|you want one simple button|
+recraft|1|you need icons or logos as real vector files|you want photos|Set of 4 matching line icons: fan, ladder, bolt, clipboard. Same thickness, rounded corners, one color.
+adobeexpress|1|you want a quick flyer with Adobe quality|you need full photo editing|
+msdesigner|1|you want free pictures and stickers with no learning|you need large professional files|Die-cut sticker of a smiling coffee cup wearing a hard hat, thick white border.
+photoshop|3|the edit has to be perfect|you need a quick fix on your phone|Remove the ladder and match the wall and floor behind it.
+lightroom|2|you have lots of photos to fix the same way|you want to add or remove objects heavily|
+luminar|1|you want one-click improvements on landscapes and rooms|you don't want to pay for an app|
+picsart|1|you edit on your phone and want fun cutouts|you want a clean, plain tool|
+pixlr|1|you need a quick crop, cutout or fix for free|ads bother you|
+gimp|3|you want free, deep photo editing on a computer|you want it easy|
+krita|2|you draw or paint by hand|you're fixing photos|
+invoke|3|you want private image making with a friendlier screen than ComfyUI|you don't have a graphics card|
+kittl|1|you're designing a shirt, label or badge|you need photo editing|Vintage round badge for a workshop, banner across the middle, est. year at the bottom, two colors.
+looka|1|you want lots of logo ideas quickly|you want a one-of-a-kind logo|
+vectorizer|1|you have a logo picture and need it sharp at any size|the picture is a detailed photo|
+claudecode|2|you have a project and want it changed, fixed and tested for you|you only want a quick code answer; use the chat|Look through this project and tell me in plain English what it does and what's broken. Don't change anything yet.
+codex|2|you pay for ChatGPT and want its coding agent|you want to stay free with no limits|Add a dark mode button to this app. Show me what you changed before finishing.
+antigravity|3|you want several coding agents working at once|you're on a phone|
+windsurf|3|you want a code editor with an agent built in|you don't edit code|
+devin|3|you want to hand off a whole coding ticket|you can't review the result|
+base44|1|you want an app with logins and saved data by describing it|you want to move the code elsewhere easily|Build a tool checkout list. Each tool has a photo, who has it, and when it's due back.
+emergent|1|you want a full app, front and back, from chat|you're watching credits closely|
+rork|1|you want a real phone app, not a website|a web page saved to your Home Screen would do|A mileage logger. One big button starts a trip, another ends it. Show this month's total.
+flutterflow|3|you want full control building a phone app visually|you want it done by chat alone|
+bubble|3|your web app has complex rules|you need something this afternoon|
+softr|1|your info is already in a spreadsheet and people need to see it|you need custom features|
+glide|1|a crew needs to use a spreadsheet on their phones|you need an app store app|
+stitch|1|you want to see what an app could look like|you need it to actually work|A simple phone screen for logging hours: job name, start, stop, notes, and a large Save button.
+durable|1|you need a basic business website today|you want a custom look|
+cline|3|you want an open coding agent and will bring your own AI key|you don't want to manage API costs|
+opencode|3|you like the terminal and want a free, open agent|terminals make you nervous|
+aider|3|you use Git and want small, clean code edits|you're new to code|
+genspark|1|you want research turned straight into slides or a sheet|you want to control every step|Research [topic] and build a comparison sheet with sources for every row.
+manus|1|the job has many online steps and you want it handled|the job needs your passwords or payment|Find 10 suppliers of [item] in [state]. Give me name, phone, website and a source link in a table.
+scispace|1|you have a hard paper and want it in plain English|you're searching for everyday facts|Explain this paper like I'm not a scientist. What did they test, on whom, and how strong is the result?
+researchrabbit|2|you found one good paper and want more like it|you want answers instead of papers|
+connectedpapers|1|you want a picture of how a topic's papers connect|you already know the field|
+litmaps|2|you want to see how research grew over time|you need a quick answer|
+googlescholar|1|you want free search of papers, patents and court cases|you want a summary|
+pubmed|2|you're checking real medical studies|you need advice for yourself; ask your doctor|
+openalex|3|you want research data in bulk|you want to read one paper|
+zotero|2|you save lots of sources and need them organized|you're saving two links|
+arena|1|you want to compare AI answers side by side|your question has private details in it|Explain [something you know well] in five sentences.
+artificialanalysis|2|you want to know which AI model is best or cheapest|you just want to try one; use Arena|
+archiveorg|1|you need an old book, manual or a web page that's gone|you need something new|
+chatpdf|1|you have one PDF and a question right now|you have many files; use NotebookLM|What are the torque specs and the page they're on?
+askyourpdf|1|your documents are very long|one short PDF|
+humata|1|you need answers pulled across several files|you only have one|
+pdfgear|1|you want a free PDF editor on a computer|you need it in a browser|
+smallpdf|1|you need one quick PDF fix in the browser|the file is private|
+ilovepdf|1|you need to merge, split or convert for free|the file is private|
+stirling|3|you want all the PDF tools, but private|you don't run a home server|
+docling|3|you need clean tables and text out of many files|you have one file|
+transkribus|2|you have old letters or records in handwriting|the page is printed; any OCR tool will do|
+nanonets|2|you handle stacks of invoices or receipts|you have a handful; ask ChatGPT or Claude|
+beautifulai|1|you want slides that stay neat as you edit|you want it free|
+pitch|1|a team is working on the same deck|you want AI to write the whole thing|
+rodin|2|you want the most detailed 3D model|you want lots of free tries|
+hitem3d|1|you want a detailed model for 3D printing|the part has to fit something exactly|
+sloyd|1|you want a simple prop you can adjust with sliders|you need organic shapes like people|
+zoo|2|you need a real part with exact sizes, from a description|you want a decorative figure|A flat mounting plate 4 x 3 x 0.25 inches with four 0.2-inch holes, each 0.4 inches in from the corners. Round the corners 0.25 inches.
+adam|1|you want a simple part you can tweak with sliders|you need full engineering drawings|A cable clip for a 1/2-inch cable with one screw hole. Let me change the cable size.
+tinkercad|1|you're new to 3D and want a part today|the part has complex curves|
+fusion|3|you're making a real product part|you need something in ten minutes|
+onshape|3|you want pro CAD on any device, even your phone|your design must stay private on the free plan|
+freecad|3|you want free CAD you own forever|you want an easy start|
+openscad|2|you want AI to write the part and you just change numbers|you like dragging shapes|Write OpenSCAD code for a round spacer: 20 mm outside, 6 mm hole, 10 mm tall. Put the sizes at the top so I can change them.
+hunyuan3d|3|you want free photo-to-3D at home|you don't have a graphics card|
+trellis|3|you want strong open photo-to-3D and have the hardware|your computer is modest|
+spline|2|you want a 3D scene on a website|you're printing a part|
+polycam|1|you want a room or object scanned with your phone|you need exact install measurements; use a tape|
+kiri|1|you want a 3D copy of a small object|it's shiny, clear or thin|
+worldlabs|1|you want to walk around inside a picture|you need true measurements|A large empty warehouse at sunrise, high ceilings, light through skylights, polished concrete floor.
+sketchfab|1|someone may have already made the model|you need full rights without checking the license|
+polyhaven|1|you need free materials or lighting for 3D|you don't use 3D software|
+gumloop|2|you want AI steps inside an automation|you only need simple app links|
+lindy|1|you want help with email and scheduling|you're not ready to connect your inbox|Every morning, read my unread email and give me a short list of what needs a reply. Draft replies but never send them.
+relevance|2|you want several AI helpers for sales or support|it's just you|
+activepieces|2|you want an open Zapier alternative|you need a rare app connection; Zapier has more|
+powerautomate|2|your company runs on Microsoft 365|you don't use Microsoft|
+copilotstudio|3|a company wants its own Microsoft chat agent|it's for personal use|
+sim|2|you want to draw an AI agent as connected blocks|you want it built by chat|
+langflow|3|you're testing AI app ideas on your own machine|you don't want to install anything|
+crewai|3|a job needs several AI roles working together|one chat can do it|
+ifttt|1|you want your phone or house to do something by itself|the job has many steps|
+nodered|3|you're wiring sensors or equipment data together|there's no hardware involved|
+browseruse|3|you want AI to click through websites|the site needs your login or payment|
+airtable|2|your spreadsheet has outgrown itself|a simple list is enough|Build a base to track jobs: customer, city, dates, status, photos, invoice sent.
+jan|1|you want a free private chat app on a computer|you want it on your phone|
+anythingllm|2|you want to ask private documents questions offline|your computer is slow|
+msty|2|you want local and online models in one window|you want everything open source|
+llamacpp|3|you want the fastest, leanest local AI|you want an app with buttons|
+koboldcpp|2|you want one file that just runs, for stories and chat|you care about looks|
+localai|3|you want one private AI server for the whole house|you don't run a server|
+edgegallery|2|you want to try Google's AI on a phone with no signal|your phone is older|
+locallyai|1|you have an iPhone and want simple offline AI|you have Android|
+offgrid|2|you want chat, pictures and voice offline on a phone|your phone is short on storage|
+drawthings|2|you want to make pictures on an iPhone or Mac with no internet|you use Android or Windows|
+librechat|3|you want one private screen for all your AI accounts|one AI app is enough|
+julius|1|you have a spreadsheet and want answers, not formulas|the file is highly private|Which jobs cost the most per day? Show a bar chart and list anything that looks like a mistake.
+quadratic|2|you want a spreadsheet that can write its own code|you mostly work on a phone|
+sheets|1|you want a free spreadsheet you can open anywhere|you need heavy Excel features|Make a mileage log with date, start, end, purpose, total miles, and a monthly total.
+excel|2|you already pay for Microsoft and work in Excel|you only need simple lists|
+powerdrill|1|you want charts from a file by asking|you need to check every step|
+formulabot|1|you know what you want but not the formula|you'd rather ask a general AI chat|If hours are over 40, pay the extra at time and a half. Hours are in B2 and rate is in C2.
+numerous|1|you have hundreds of rows to sort or label|you have ten rows|
+hex|3|a team works with data together|it's just you and one file|
+deepnote|3|you want shared data notebooks|you don't want to see code|
+powerbi|3|you need dashboards for a business|you need one chart|
+tableau|3|you want beautiful, deep charts|you need something quick or private for free|
+datawrapper|1|you need one clean chart to share|you want live business dashboards|
+flourish|1|you want a chart that moves|your data can't be public|
+duckdb|3|your file is too big for Excel|your file opens fine in Excel|
+orange|2|you want to try predictions without code|you only need totals|
+kepler|2|you have lots of locations and want a striking map|you need driving routes|
+felt|2|a team shares and edits maps|you want free personal maps|
+googleearth|1|you want to see a building or site from above|you need today's view|
+mymaps|1|you want your own pins on a map you can share|you have thousands of points|
+storymaps|1|you want to tell a trip's story with a map and photos|you just need directions|
+arcgis|3|you need professional mapping|you need a simple pin map|
+earthengine|3|you want to see how land changed over years|you don't code; use Timelapse instead|
+copernicus|2|you want recent satellite pictures for free|you need to see small things like vehicles|
+batchgeo|1|you have a list of addresses and want a map now|the addresses are private|
+geojsonio|2|you need to draw a map shape and save it|you want a pretty finished map|
+mapshaper|2|a map file is too big or the wrong type|you don't have map files|
+maplibre|3|you're building a map into your own site for free|you don't build sites|
+osm|1|you need free map data you're allowed to use|you want traffic and reviews|
+umap|1|you want a free custom map without Google|you want satellite detail|
+optimoroute|2|you have many stops and want the fastest order|you have three stops|
+grammarly|1|you want mistakes caught everywhere you type|you dislike constant suggestions|
+quillbot|1|a sentence sounds wrong and you want options|you want something written from scratch|
+languagetool|1|you want grammar checks in more than one language|you want style coaching|
+hemingway|1|your writing is too long or hard to read|you need formal academic style|
+wordtune|1|you want to change the tone of a sentence|you're rewriting whole pages|
+deeplwrite|1|you want polished business wording|you want creative writing|
+sudowrite|1|you're writing fiction and get stuck|you're writing emails|
+novelcrafter|2|you're keeping track of a whole book|you're writing something short|
+prowritingaid|2|you want a deep report on a chapter|you want quick fixes|
+jasper|2|a company needs marketing in one voice|you write now and then; ChatGPT or Claude is enough|
+copyai|2|a sales team writes lots of outreach|it's for personal use|
+buffer|1|you want to plan social posts ahead|you post once a month|
+notion|2|you want notes, lists and documents in one place|you only need simple notes|
+khanmigo|1|a student needs help without being handed answers|you want a fast answer|
+khan|1|you want free lessons from the ground up|you want a certificate|
+quizlet|1|you're memorizing terms|you need to understand something deeply|
+anki|2|you want to remember something for years|you're cramming tonight|
+knowt|1|you want flashcards made from your notes or a video|you'd rather write your own|
+studyfetch|1|you want a tutor built from your own material|you only have one short page|
+youlearn|1|you learn from videos and want help alongside|you want a full course|
+duolingo|1|you want a daily language habit|you need to speak next week; try Speak|
+speak|1|you want to practice talking out loud|you mostly need to read|
+brilliant|1|you learn by solving puzzles|you want long video lectures|
+magicschool|1|you're teaching or training people|you're the student|Make a 10-question safety quiz about [topic] for new workers, with answers and one-line explanations.
+anthropicacademy|1|you want to get more out of Claude|you want lessons on every AI|
+elementsofai|1|you want to understand AI in plain English|you want to learn a specific app|
+deeplearningai|2|you want to go from user to builder|you don't want any code|
+jobber|1|you want quotes, schedule and invoices in one place|you have a few big customers a year|
+housecallpro|1|you do many home-service calls a week|you mostly do large commercial jobs|
+quoteiq|1|you quote jobs from photos|your work needs custom engineering|
+handoff|1|you price remodeling work|you're in commercial or specialty trades|
+buildxact|2|you build or remodel homes|you don't work from plans|
+togal|2|you bid from commercial floor plans often|you bid a few jobs a year|
+stackct|2|you need measured takeoffs from drawings|you don't get PDF plans|
+kreo|2|you want AI takeoff at a lower price|the drawings are poor scans|
+companycam|1|you want jobsite photos sorted by address, with proof of work|your phone's album is enough|
+safetyculture|1|you do inspections or safety checklists|you need one paper form|Checklist for a daily scissor lift inspection before use, with pass, fail and notes for each item.
+fieldwire|2|a crew works from the same drawings|you work alone with no plans|
+hubspot|2|you're tracking leads and follow-ups|you have a handful of steady customers|
+quickbooks|2|you want your books, invoices and expenses together|your accountant already uses something else|
