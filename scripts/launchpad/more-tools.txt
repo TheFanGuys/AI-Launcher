@@ -1,0 +1,231 @@
+# key|name|url|mode|price|description|input|output|try|caution
+# mode: W web, D download, S local setup, A phone app.  price: f free option, o free/open source, u check pricing
+elevenmusic|ElevenLabs Music|https://elevenlabs.io/music|W|f|Full songs and instrumentals with section-by-section editing.|A description, or lyrics and a style|A finished song or instrumental|Ask for a 30-second upbeat intro for a shop video.|Check which plan covers commercial use.
+flowmusic|Google Flow Music|https://www.flowmusic.app/|W|f|Google's song maker, running its Lyria music models.|A song idea, lyrics or your own recording|A full song you can keep editing|Describe a slow blues track about a long drive.|Check the license terms before using songs commercially.
+mureka|Mureka|https://www.mureka.ai/|W|f|Full songs with vocals, a close Suno alternative.|Lyrics or a song description|A song with vocals or an instrumental|Paste a short chorus and pick a style.|Downloads and commercial rights depend on the plan.
+stableaudio|Stable Audio|https://stableaudio.com/|W|f|Music, loops and sound effects from text.|A description of the sound and its length|An audio track, loop or effect|Ask for a 20-second warehouse ambience loop.|Better at instrumentals than sung vocals.
+soundraw|SOUNDRAW|https://soundraw.io/|W|u|Royalty-free background music you shape by mood and length.|A mood, genre and length|A background track you can rearrange|Make a 60-second bed for a job walkthrough video.|Downloading needs a paid plan.
+aiva|AIVA|https://www.aiva.ai/|W|f|Film-style and orchestral scores, with MIDI export.|A style preset or reference track|A composed score you can edit note by note|Generate a short cinematic theme.|Ownership terms differ by plan.
+mubert|Mubert|https://mubert.com/|W|f|Background music and streams for video and apps.|A prompt, mood and duration|A background track|Create a calm two-minute loop.|Read the license for your use.
+loudly|Loudly|https://www.loudly.com/|W|f|Quick tracks by genre, energy and length.|Genre, energy and length|An instrumental track in several versions|Make three versions of one idea and compare.|Free downloads are limited.
+soundful|Soundful|https://soundful.com/|W|f|Template-based background tracks and loops.|A genre template|A track or loop|Pick a template and generate two options.|License level depends on the plan.
+boomy|Boomy|https://boomy.com/|W|f|Fast, beginner-friendly song maker.|A style choice|A simple finished song|Make a song in one tap, then change the drums.|Less control than the bigger tools.
+acestep|ACE-Step|https://github.com/ace-step/ACE-Step-1.5|S|o|Open-source song generator that runs on your own PC.|Lyrics and style tags|A song made on your own machine|Generate a short track on a gaming laptop.|Needs a graphics card and some setup.
+musicgen|MusicGen (AudioCraft)|https://github.com/facebookresearch/audiocraft|S|o|Meta's open-source music and sound models.|A text description|Short instrumental clips|Generate a 10-second riff.|Developer setup; check the model license.
+moises|Moises|https://moises.ai/|W|f|Split songs into vocals, drums, bass and more; change key or speed.|A song file you have rights to use|Separate tracks, chords and tempo|Pull the drums out to practice along.|Free uploads are limited.
+lalal|LALAL.AI|https://www.lalal.ai/|W|f|Separate vocals and instruments cleanly.|An audio or video file|Vocal and instrument stems|Split one short clip and listen for leftovers.|The free trial is limited.
+uvr|Ultimate Vocal Remover|https://github.com/Anjok07/ultimatevocalremovergui|D|o|Free desktop program that removes vocals or instruments.|A song file|Separate vocal and backing tracks|Make a karaoke version of a track.|Large download; faster with a graphics card.
+landr|LANDR|https://www.landr.com/|W|u|Automatic mastering to make a mix sound finished.|A mixed song file|A mastered track|Master one song and compare the volume.|Mastering won't fix a bad mix.
+bandlab|BandLab|https://www.bandlab.com/|W|f|Free online studio for recording, mixing and mastering.|Recordings, loops or MIDI|A multi-track song|Record a riff on your phone and add drums.|Some tools need a membership.
+freesound|Freesound|https://freesound.org/|W|o|Huge library of real recorded sound effects. Not AI.|A search word|Downloadable sounds|Search for a fan hum or scissor lift.|Each sound has its own license.
+murf|Murf AI|https://murf.ai/|W|f|Studio-style voiceovers timed to slides and video.|A script|A voiceover track|Narrate a one-minute training intro.|The free plan limits downloads.
+speechify|Speechify|https://speechify.com/|W|f|Reads documents, web pages and books out loud.|Text, a PDF or a photo of a page|Spoken audio|Listen to a manual while driving.|The best voices are paid.
+fishaudio|Fish Audio|https://fish.audio/|W|f|Expressive voices and low-cost voice cloning.|A script, or a sample of your own voice|Speech audio|Try the same line in three voices.|Only clone voices you have permission to use.
+cartesia|Cartesia|https://cartesia.ai/|W|f|Very fast speech for phone agents and live apps.|Text or an app connection|Real-time speech|Test a greeting in the playground.|Aimed at developers.
+hume|Hume AI|https://www.hume.ai/|W|f|Voices you can direct by emotion.|A script and acting notes|Expressive speech|Ask for a tired foreman, then a cheerful one.|Listen for odd emphasis.
+wellsaid|WellSaid|https://www.wellsaid.io/|W|u|Polished business and training narration.|A script|A clean voiceover|Narrate a short safety message.|Priced for business use.
+resemble|Resemble AI|https://www.resemble.ai/|W|u|Custom voices, plus tools that detect fake audio.|A script and an approved voice|Speech or a detection result|Try a stock voice first.|Get written permission to clone a voice.
+chatterbox|Chatterbox|https://github.com/resemble-ai/chatterbox|S|o|Open-source speech with emotion control, run on your PC.|A script|Speech made locally|Generate one sentence at two emotion levels.|Needs Python setup.
+kokoro|Kokoro|https://github.com/hexgrad/kokoro|S|o|Small open-source voice model that runs on modest hardware.|Text|Speech made locally|Read a paragraph offline.|Needs Python setup.
+auphonic|Auphonic|https://auphonic.com/|W|f|Automatic volume leveling and noise cleanup.|A recording|Evenly leveled, cleaner audio|Run one noisy voice memo through it.|Free hours are limited each month.
+riverside|Riverside|https://riverside.fm/|W|f|Record interviews and podcasts in high quality, then edit.|You and a guest on camera or mic|Separate high-quality tracks and clips|Record a two-minute test with a friend.|Free recordings have limits.
+podcastle|Podcastle|https://podcastle.ai/|W|f|Podcast recording, editing and AI voices in one place.|Your recording or a script|An edited episode|Record an intro and clean it up.|Some features are paid.
+cleanvoice|Cleanvoice|https://cleanvoice.ai/|W|u|Removes ums, mouth noise and dead air.|A spoken recording|A tighter recording|Upload a rambling voice memo.|Check that it didn't cut real words.
+krisp|Krisp|https://krisp.ai/|D|f|Blocks background noise live on calls.|Your microphone during a call|Clean live audio and notes|Take a call next to a running fan.|Runs on your device during calls.
+turboscribe|TurboScribe|https://turboscribe.ai/|W|f|Simple, accurate transcription of long files.|An audio or video file|A transcript and subtitles|Upload a recorded site walk.|The free tier has daily limits.
+macwhisper|MacWhisper|https://goodsnooze.gumroad.com/l/macwhisper|D|f|Private transcription on a Mac.|An audio file|A transcript made on your Mac|Drop in a voice memo.|Mac only.
+whispercpp|Whisper.cpp|https://github.com/ggml-org/whisper.cpp|S|o|Fast offline transcription for almost any computer.|An audio file|A transcript|Transcribe a memo with no internet.|Command-line tool.
+fireflies|Fireflies|https://fireflies.ai/|W|f|Joins meetings, takes notes and lists action items.|An online meeting|A transcript, summary and to-do list|Try it on one internal call.|Tell everyone they're being recorded.
+fathom|Fathom|https://fathom.video/|W|f|Free meeting recorder with quick summaries.|A video call|A recording, summary and highlights|Record one call and read the summary.|Tell everyone they're being recorded.
+granola|Granola|https://www.granola.ai/|D|f|Turns your rough meeting notes into clean ones.|Your notes plus the call audio|Tidy notes and next steps|Type three words during a call and see what it builds.|Tell others you're using it.
+wispr|Wispr Flow|https://wisprflow.ai/|D|f|Talk instead of typing, in any app.|Your voice|Clean typed text|Dictate a text to a customer.|Sends audio to the cloud.
+aistudio|Google AI Studio|https://aistudio.google.com/|W|f|Google's free test bench for Gemini, speech, images and small apps.|A prompt, file or script|Text, speech, images or a working app|Turn a script into two-person dialogue.|Built for developers, but usable by anyone.
+flow|Google Flow (Veo)|https://flow.google.com/|W|f|Google's video maker, built on Veo, with sound.|A prompt or images|Short video clips with sound|Describe one shot, including the sound.|Clip limits depend on your Google plan.
+seedance|Seedance|https://seed.bytedance.com/en/seedance2_0|W|u|ByteDance's video model, strong on camera moves.|A prompt or reference images|Short cinematic clips|Ask for a slow orbit around an object.|Access varies by country and app.
+hailuo|Hailuo AI|https://hailuoai.video/|W|f|MiniMax video maker, good at natural motion.|A prompt or photo|Short video clips|Animate one still photo.|Free clips may carry a watermark.
+wan|Wan|https://wan.video/|W|f|Alibaba's video model, with open-source versions.|A prompt or image|Short video clips|Compare it with Kling on the same prompt.|Free use is limited.
+higgsfield|Higgsfield|https://higgsfield.ai/|W|f|Ready-made camera moves and effects, with several video models.|A photo or prompt|Stylized cinematic clips|Apply a crash zoom to a product photo.|Credits go quickly.
+pixverse|PixVerse|https://pixverse.ai/|W|f|Quick clips and trending effects.|A photo or prompt|Short effect clips|Try one template on a photo.|Results vary; test short.
+vidu|Vidu|https://www.vidu.com/|W|f|Video from reference images that keeps characters consistent.|One or more reference images|Short clips|Use two photos of the same mascot.|Check that details stay the same.
+ltx|LTX Video|https://github.com/Lightricks/LTX-2|S|o|Open-source video model you can run yourself.|A prompt or image|Video made on your own PC|Make a small, short test clip first.|Needs a strong graphics card.
+hunyuanvideo|HunyuanVideo|https://github.com/Tencent-Hunyuan/HunyuanVideo|S|o|Tencent's open-source video model.|A prompt|Video made on your own PC|Run the smallest setting first.|Heavy graphics card needs.
+metaai|Meta AI|https://www.meta.ai/|W|f|Free assistant that also makes images and short videos.|A question, prompt or photo|Answers, images and clips|Ask for a short clip of a desert road.|Check your sharing and privacy settings.
+captions|Captions|https://www.captions.ai/|W|u|Phone-friendly talking videos with captions and eye contact fixes.|A selfie video|A polished captioned clip|Record 20 seconds and add captions.|Mostly a paid app.
+invideo|InVideo AI|https://invideo.io/|W|f|Turns one prompt into a full edited video.|A topic or script|A video with footage, voice and music|Ask for a 30-second explainer.|Free exports are watermarked.
+veed|VEED|https://www.veed.io/|W|f|Browser editor with subtitles, avatars and cleanup.|A video clip|An edited, subtitled video|Subtitle a short clip.|Free exports are limited.
+kapwing|Kapwing|https://www.kapwing.com/|W|f|Simple online editor for clips, subtitles and resizing.|A video or image|An edited clip in any size|Turn a wide clip into a vertical one.|Free exports are limited.
+clipchamp|Clipchamp|https://clipchamp.com/|W|f|Microsoft's free editor with captions and AI voices.|Clips and text|A finished video|Add an AI voiceover to a slideshow.|Best on a computer.
+kdenlive|Kdenlive|https://kdenlive.org/|D|o|Free, open-source video editor.|Video clips|An edited video|Trim and join three clips.|Computer only.
+topaz|Topaz Labs|https://www.topazlabs.com/|D|u|Sharpen, denoise and upscale photos and video.|A blurry or small photo or clip|A sharper, larger version|Test one old photo.|Paid; needs a decent computer.
+hyperframes|HyperFrames|https://github.com/heygen-com/hyperframes|S|o|Lets an AI coding assistant build motion graphics as video.|A description, through a coding assistant|A rendered MP4|Ask for an animated title card.|Needs a coding assistant and setup.
+leonardo|Leonardo AI|https://leonardo.ai/|W|f|Image maker with daily free credits, good for art and characters.|A prompt or reference image|Images and short motion|Make the same character in three poses.|Free images may be public.
+flux|FLUX|https://bfl.ai/|W|u|Realistic image models from Black Forest Labs.|A prompt or photo|Photorealistic images and edits|Ask for a product shot on concrete.|You pay per image.
+krea|Krea|https://www.krea.ai/|W|f|Many image and video models in one place, plus live drawing.|A sketch, prompt or photo|Images, upscales and video|Draw a rough shape and watch it render.|Free use is limited each day.
+recraft|Recraft|https://www.recraft.ai/|W|f|Makes real vector art, icons and logos.|A prompt or style reference|Vector or image files|Make a matching set of four icons.|Commercial rights depend on the plan.
+adobeexpress|Adobe Express|https://www.adobe.com/express/|W|f|Quick flyers, posts and photo fixes.|A photo or template|A finished design|Make a flyer from a template.|Some assets are paid.
+msdesigner|Microsoft Designer|https://designer.microsoft.com/|W|f|Free images and simple designs.|A prompt or photo|Images, cards and posts|Make a sticker.|Needs a Microsoft account.
+photoshop|Adobe Photoshop|https://www.adobe.com/products/photoshop.html|D|u|The professional photo editor, with Generative Fill.|A photo|A retouched image|Remove a ladder from a jobsite photo.|Subscription.
+lightroom|Adobe Lightroom|https://www.adobe.com/products/photoshop-lightroom.html|D|u|Organize photos and fix light, color and noise.|Your photos|Corrected photos|Denoise a dark warehouse shot.|Subscription for most features.
+luminar|Luminar Neo|https://skylum.com/luminar|D|u|Photo editor with one-click sky, light and cleanup tools.|A photo|An enhanced photo|Swap a gray sky.|Paid software.
+picsart|Picsart|https://picsart.com/|W|f|Phone-first photo editor with cutouts and effects.|A photo|An edited image or cutout|Remove a background in one tap.|Free tools have limits.
+pixlr|Pixlr|https://pixlr.com/|W|f|Quick browser photo editor.|A photo|An edited image|Crop, brighten and remove a background.|The free version shows ads.
+gimp|GIMP|https://www.gimp.org/|D|o|Free photo editor for computers.|A photo or layers|An edited image|Combine two photos with layers.|Takes time to learn; AI needs add-ons.
+krita|Krita|https://krita.org/|D|o|Free digital painting program.|A sketch|Digital artwork|Trace a rough drawing.|AI features need a separate add-on.
+invoke|InvokeAI|https://github.com/invoke-ai/InvokeAI|S|o|Run image models on your own PC with a clean interface.|A prompt or sketch|Images made locally|Generate one image offline.|Needs a graphics card.
+kittl|Kittl|https://www.kittl.com/|W|f|Shirt, label and vintage lettering designs.|Text and a template|Print-ready artwork|Make a vintage shop badge.|Free exports are limited.
+looka|Looka|https://looka.com/|W|u|Logo and brand kit maker.|A business name and style picks|Logo options|Generate ten logos and save two.|Free to try; you pay to download.
+vectorizer|Vectorizer.AI|https://vectorizer.ai/|W|u|Turns a blurry logo into clean vector art.|A small logo image|A scalable vector file|Convert an old logo for a truck decal.|Downloading may need a plan.
+claudecode|Claude Code|https://claude.com/product/claude-code|W|u|Claude working directly in your project: builds, fixes and tests.|A project and a plain-English request|Working code changes|Ask it to add a button to one of your apps.|Review changes; needs a paid Claude plan.
+codex|OpenAI Codex|https://openai.com/codex/|W|f|OpenAI's coding agent, included with ChatGPT.|A project and a task|Code changes to review|Ask it to explain a repo.|Free use is limited.
+antigravity|Google Antigravity|https://antigravity.google/|D|f|Google's coding app that runs several agents at once.|A project folder and goals|Code, plans and test results|Have it build a one-page tool.|Computer app; weekly limits.
+windsurf|Windsurf|https://windsurf.com/|D|f|Code editor with a built-in AI agent.|A project folder|Code changes|Ask for one small fix.|Computer app.
+devin|Devin|https://devin.ai/|W|u|Works on coding jobs on its own and reports back.|A task and a repo|A proposed code change|Give it one small bug.|Usage-based cost; review everything.
+base44|Base44|https://base44.com/|W|f|Plain-English apps with logins and a database built in.|A description of the app|A working web app|Build a tool checkout list.|Free credits run out fast.
+emergent|Emergent|https://emergent.sh/|W|f|Builds full web and phone apps by chat.|A description|A working app|Build a simple booking page.|Credits run out; test before relying on it.
+rork|Rork|https://rork.com/|W|f|Builds iPhone and Android apps from a description.|An app idea|A phone app you can preview|Describe a mileage logger.|App stores need developer accounts.
+flutterflow|FlutterFlow|https://www.flutterflow.io/|W|f|Visual builder for real phone apps.|Screens you drag together, or a prompt|An iPhone, Android or web app|Build a three-screen app.|More to learn than chat builders.
+bubble|Bubble|https://bubble.io/|W|f|Mature no-code builder for complex web apps.|A description or drag-and-drop design|A web app with a database|Start with its AI page generator.|Takes time to learn.
+softr|Softr|https://www.softr.io/|W|f|Turns a spreadsheet or database into a portal.|A table of data|A client portal or internal tool|Make a customer list app.|Free plan limits.
+glide|Glide|https://www.glideapps.com/|W|f|Phone-friendly business apps from a spreadsheet.|A spreadsheet|A mobile app for a crew|Turn a parts list into an app.|Free plan limits.
+stitch|Google Stitch|https://stitch.withgoogle.com/|W|f|Designs app screens from words or a sketch.|A description or drawing|Screen designs and code|Photograph a napkin sketch.|It's a design, not a finished app.
+durable|Durable|https://durable.com/|W|f|Makes a small-business website in about a minute.|Your business type and name|A basic business website|Generate one and see how it reads.|A custom domain is paid.
+cline|Cline|https://cline.bot/|D|o|Open-source coding agent inside your editor.|A project and an AI key|Code changes|Ask it to explain a file.|You pay for the AI model you connect.
+opencode|OpenCode|https://opencode.ai/|D|o|Open-source coding agent with a choice of models.|A project folder|Code changes|Try it with a free model.|Runs in a terminal or desktop app.
+aider|Aider|https://aider.chat/|S|o|Open-source coding helper for the terminal.|A project and an AI key|Code changes saved in Git|Ask for one small edit.|Command line only.
+genspark|Genspark|https://www.genspark.ai/|W|f|Agent that researches and builds slides, sheets and pages.|A question or task|A report, deck or sheet|Ask for a sourced comparison.|Check the sources.
+manus|Manus|https://manus.im/|W|f|General agent that does multi-step online jobs.|A goal|Finished files or research|Ask for a supplier list with links.|Credits go quickly; check results.
+scispace|SciSpace|https://scispace.com/|W|f|Explains research papers in plain English.|A paper or a question|Plain-English explanations|Upload a paper and ask what they tested.|Read key claims in the original.
+researchrabbit|ResearchRabbit|https://www.researchrabbit.ai/|W|f|Finds papers related to ones you like.|One or two papers|A map of related papers|Start from one good paper.|For academic papers.
+connectedpapers|Connected Papers|https://www.connectedpapers.com/|W|f|Draws a map around a single paper.|A paper title|A visual graph of related work|Search one paper and look for clusters.|Free graphs are limited each month.
+litmaps|Litmaps|https://www.litmaps.com/|W|f|Timeline maps of how research connects.|A paper or topic|A citation map|Map a topic you know.|Free plan limits.
+googlescholar|Google Scholar|https://scholar.google.com/|W|f|Free search across research papers, patents and court cases.|A search|Papers, patents and case law|Search a product patent.|Full text isn't always free.
+pubmed|PubMed|https://pubmed.ncbi.nlm.nih.gov/|W|f|The government's medical research search. Not AI.|A health topic|Medical study summaries|Look up one supplement.|Not a substitute for a doctor.
+openalex|OpenAlex|https://openalex.org/|W|f|Free, open index of world research.|A topic, author or place|Papers and trends|See who publishes on a topic.|Better for data than reading.
+zotero|Zotero|https://www.zotero.org/|D|o|Free library for saving and citing sources.|Web pages, books and PDFs|An organized source library|Save five sources and make a bibliography.|Not an AI tool by itself.
+arena|Arena (LMArena)|https://arena.ai/|W|f|Compare AI models side by side and see rankings.|One question|Two answers from different models|Ask something you know the answer to.|Don't enter private information.
+artificialanalysis|Artificial Analysis|https://artificialanalysis.ai/|W|f|Charts of AI model quality, speed and price.|A model name|Comparison charts|Look up the top speech models.|Benchmarks aren't everything.
+archiveorg|Internet Archive|https://archive.org/|W|f|Old books, web pages, film and audio. Not AI.|A title or web address|Archived originals|Find an old equipment manual.|Check the rights before reusing.
+chatpdf|ChatPDF|https://www.chatpdf.com/|W|f|Ask questions about a PDF with no setup.|A PDF|Answers with page references|Ask a manual for its torque specs.|Check specs on the actual page.
+askyourpdf|AskYourPDF|https://askyourpdf.com/|W|f|Handles very long documents and whole collections.|One or more documents|Answers and summaries|Upload a long spec book.|The free tier is small.
+humata|Humata|https://www.humata.ai/|W|f|Cited answers across many files.|A set of documents|Answers with sources|Compare two manuals.|Free pages are limited.
+pdfgear|PDFgear|https://www.pdfgear.com/|D|f|Free PDF editor with an AI helper.|A PDF|An edited, merged or summarized PDF|Fill and sign a form.|Some AI features need internet.
+smallpdf|Smallpdf|https://smallpdf.com/|W|f|Convert, compress, merge and sign PDFs.|A PDF or Office file|A converted or smaller file|Shrink a PDF for email.|Free use is limited.
+ilovepdf|iLovePDF|https://www.ilovepdf.com/|W|f|Merge, split, convert and OCR PDFs.|A PDF or photos|A new PDF or Office file|Merge jobsite photos into one PDF.|Avoid uploading sensitive documents.
+stirling|Stirling PDF|https://github.com/Stirling-Tools/Stirling-PDF|S|o|Private PDF toolbox you host yourself.|PDFs|Edited PDFs, processed at home|Run it on your home server.|Needs setup.
+docling|Docling|https://github.com/docling-project/docling|S|o|Turns messy documents into clean text for AI.|PDFs and Office files|Clean text and tables|Convert one PDF with tables.|Command line or Python.
+transkribus|Transkribus|https://www.transkribus.org/|W|f|Reads old handwriting.|A scan of handwritten pages|Typed text|Try an old family letter.|Accuracy depends on the handwriting.
+nanonets|Nanonets|https://nanonets.com/|W|u|Pulls data out of invoices, receipts and forms.|Invoices, receipts or forms|A table of fields|Extract totals from five receipts.|Built for businesses.
+beautifulai|Beautiful.ai|https://www.beautiful.ai/|W|u|Slides that lay themselves out.|An outline or prompt|A designed slide deck|Turn six bullet points into a deck.|Paid after the trial.
+pitch|Pitch|https://pitch.com/|W|f|Clean team presentations with AI drafts.|A prompt or notes|An editable deck|Draft a five-slide company intro.|Some features are paid.
+rodin|Hyper3D Rodin|https://hyper3d.ai/|W|u|Highly detailed 3D models.|A photo or text|A detailed 3D model|Upload one clean product photo.|Downloads use credits.
+hitem3d|Hi3D|https://www.hi3d.ai/|W|f|Detailed 3D models aimed at 3D printing.|One or more photos|A printable 3D model|Make a small figurine.|Check it in your slicer before printing.
+sloyd|Sloyd|https://www.sloyd.ai/|W|f|Adjustable 3D props with sliders.|A template or prompt|A clean game-ready model|Change the size of a barrel.|Best for simple objects.
+zoo|Zoo|https://zoo.dev/|W|f|Text-to-CAD: real, editable parts with exact dimensions.|A part description with measurements|An editable CAD file|Ask for a bracket with two 1/4-inch holes.|Measure and test before trusting a fit.
+adam|Adam|https://adam.new/|W|f|Chat your way to a parametric CAD part.|A part description|A 3D part with sliders|Make a cable clip and adjust the width.|Check dimensions before printing.
+tinkercad|Tinkercad|https://www.tinkercad.com/|W|f|Free beginner CAD in the browser.|Shapes you drag together|A printable model|Make a name tag.|Simple parts only.
+fusion|Autodesk Fusion|https://www.autodesk.com/products/fusion-360/overview|D|f|Serious CAD for product parts, free for personal use.|Sketches and dimensions|Exact parts and drawings|Model a mounting plate.|The free license has limits on business use.
+onshape|Onshape|https://www.onshape.com/|W|f|Professional CAD that runs in a browser or phone.|Sketches and dimensions|Exact parts and assemblies|Open a public part and change it.|Free designs are public.
+freecad|FreeCAD|https://www.freecad.org/|D|o|Free, open-source CAD.|Sketches and dimensions|Exact 3D parts|Build a simple bracket.|Takes time to learn.
+openscad|OpenSCAD|https://openscad.org/|D|o|Parts written as code, so any AI chat can write them.|A script written by you or an AI|A printable part|Have Claude write a spacer and render it.|You check the sizes.
+hunyuan3d|Hunyuan3D|https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1|S|o|Open-source photo-to-3D you can run yourself.|A photo|A textured 3D model|Convert one simple object.|Needs a graphics card; read the license.
+trellis|TRELLIS.2|https://github.com/microsoft/TRELLIS.2|S|o|Microsoft's open-source photo-to-3D model.|A photo|A 3D model|Try one object on a plain background.|Needs a powerful graphics card.
+spline|Spline|https://spline.design/|W|f|3D scenes for websites, right in the browser.|Shapes or a prompt|An interactive 3D scene|Make a spinning logo.|AI features need a paid plan.
+polycam|Polycam|https://poly.cam/|A|f|Scan real rooms and objects with your phone.|Photos or a LiDAR walkaround|A 3D scan or floor plan|Scan a room before quoting.|Check key measurements by hand.
+kiri|KIRI Engine|https://www.kiriengine.app/|A|f|Phone 3D scanner for objects.|Phone photos all the way around an object|A 3D model|Scan a broken part.|Shiny objects scan badly.
+worldlabs|World Labs Marble|https://marble.worldlabs.ai/|W|f|Makes a 3D place you can walk through.|A photo or prompt|An explorable 3D world|Turn a warehouse photo into a scene.|Not to scale.
+sketchfab|Sketchfab|https://sketchfab.com/|W|f|Browse and download 3D models. Not AI.|A search|3D models|Search for a scissor lift.|Check each model's license.
+polyhaven|Poly Haven|https://polyhaven.com/|W|o|Free 3D textures, lighting and models. Not AI.|A search|Free assets|Grab a concrete texture.|For use inside 3D software.
+gumloop|Gumloop|https://www.gumloop.com/|W|f|Drag-and-drop AI workflows and agents.|A repeated task|An automation that runs by itself|Summarize new emails into a sheet.|Uses credits.
+lindy|Lindy|https://www.lindy.ai/|W|f|AI assistants for email, calendar and calls.|Instructions and app access|A helper that acts for you|Have it draft replies, not send them.|Start with drafts only.
+relevance|Relevance AI|https://relevanceai.com/|W|f|Build a team of AI agents without code.|A job description for the agent|A working agent|Build one that sorts leads.|Uses credits.
+activepieces|Activepieces|https://www.activepieces.com/|W|f|Open-source Zapier alternative with AI steps.|A trigger and actions|An automation|Save email attachments to Drive.|Self-hosting takes setup.
+powerautomate|Microsoft Power Automate|https://powerautomate.microsoft.com/|W|u|Automation for Microsoft 365 and Windows.|A trigger and actions|An automated flow|Save attachments to OneDrive.|License depends on your Microsoft plan.
+copilotstudio|Microsoft Copilot Studio|https://copilotstudio.microsoft.com/|W|u|Build agents for Microsoft 365.|Company documents and instructions|A company chat agent|Build a policy question bot.|Aimed at businesses.
+sim|Sim|https://www.sim.ai/|W|f|Visual builder for AI agent workflows, with open-source code.|Blocks you connect|A working agent flow|Start from a template.|Some setup needed.
+langflow|Langflow|https://www.langflow.org/|S|o|Visual builder for AI apps you host yourself.|Blocks and an AI key|An AI app or agent|Build a document chatbot.|Needs setup.
+crewai|CrewAI|https://www.crewai.com/|W|f|Teams of AI agents that split up a job.|Roles and tasks|A multi-agent workflow|Pair a researcher with a writer.|Works best with some coding.
+ifttt|IFTTT|https://ifttt.com/|W|f|Simple phone and smart-home automations.|An if-this-then-that rule|An automatic action|Log your arrival at a jobsite.|The free plan allows only a few.
+nodered|Node-RED|https://nodered.org/|S|o|Visual wiring for sensors, equipment and devices.|Device data such as Modbus or MQTT|Live control and alerts|Read one sensor and chart it.|Test control logic safely away from equipment.
+browseruse|Browser Use|https://browser-use.com/|W|f|Lets AI click through websites for you.|A task on a website|Completed web steps or data|Collect prices from a page.|Watch it; don't hand over passwords.
+airtable|Airtable|https://www.airtable.com/|W|f|Smart spreadsheet that builds apps and automations.|A list or description|A database app|Build a job tracker.|Free plan limits.
+jan|Jan|https://www.jan.ai/|D|o|Free offline ChatGPT-style app for computers.|A model you download|Private chat|Install a small model and go offline.|Speed depends on your computer.
+anythingllm|AnythingLLM|https://anythingllm.com/|D|o|Chat with your own documents, privately.|Documents and a local model|Private answers from your files|Load one manual and ask questions.|Needs a decent computer.
+msty|Msty|https://msty.ai/|D|f|Polished app that mixes local and cloud models.|A local model or AI key|Side-by-side chats|Compare two models on one question.|Some features are paid.
+llamacpp|llama.cpp|https://github.com/ggml-org/llama.cpp|S|o|The engine behind many local AI apps.|A GGUF model file|Fast local AI|Run a small model.|Command line.
+koboldcpp|KoboldCpp|https://github.com/LostRuins/koboldcpp|D|o|One-file local AI, good for stories.|A GGUF model file|Private chat and story writing|Open it with a small model.|Plain interface.
+localai|LocalAI|https://localai.io/|S|o|Your own private AI server at home.|A home server and models|Text, image and speech on your network|Install it on a Linux box.|Needs setup.
+edgegallery|Google AI Edge Gallery|https://github.com/google-ai-edge/gallery|A|o|Google's app for running AI on your phone offline.|A phone and a downloaded model|Offline chat and photo questions|Ask about a photo in airplane mode.|Newer phones work best.
+locallyai|Locally AI|https://locallyai.app/|A|f|Free offline AI for iPhone, iPad and Mac.|A downloaded model|Offline chat|Download a small model on Wi-Fi first.|Apple devices only.
+offgrid|Off Grid AI|https://github.com/off-grid-ai/mobile|A|o|Offline chat, images and voice on a phone.|A downloaded model|Offline chat, images and transcription|Test it where you have no signal.|Uses storage and battery.
+drawthings|Draw Things|https://drawthings.ai/|A|f|Makes images offline on iPhone, iPad and Mac.|A prompt or photo|Images made on your device|Generate one image in airplane mode.|Apple only; warms up your phone.
+librechat|LibreChat|https://www.librechat.ai/|S|o|One private chat screen for many AI models.|AI keys or local models|Your own chat site|Host it on your home server.|Needs setup.
+julius|Julius AI|https://julius.ai/|W|f|Upload a spreadsheet and ask questions in plain English.|A spreadsheet or CSV|Charts, stats and answers|Ask which jobs cost the most.|Check totals against the original.
+quadratic|Quadratic|https://www.quadratichq.com/|W|f|AI spreadsheet that writes its own formulas and code.|A spreadsheet|A smarter sheet with charts|Ask it to clean up a messy column.|Best on a computer.
+sheets|Google Sheets with Gemini|https://sheets.google.com/|W|f|Free spreadsheets with Google's AI in the side panel.|A sheet and a question|Formulas, tables and charts|Ask for a mileage log.|Gemini features depend on your plan.
+excel|Excel with Copilot|https://www.microsoft.com/en-us/microsoft-365/excel|W|u|Excel, with an AI that builds formulas and charts.|A workbook|Formulas, charts and summaries|Ask it to explain a formula.|Copilot needs a paid plan.
+powerdrill|Powerdrill|https://powerdrill.ai/|W|f|Ask questions of data files.|Spreadsheets or PDFs|Charts and reports|Upload one CSV.|Free plan limits.
+formulabot|Formula Bot|https://formulabot.com/|W|f|Writes Excel and Sheets formulas from words.|A plain-English request|A working formula|Ask for overtime after 40 hours.|Test on sample rows.
+numerous|Numerous.ai|https://numerous.ai/|W|u|Adds an AI function inside Sheets and Excel.|Cells of text|AI-filled cells|Sort 20 expenses into types.|Spot-check rows.
+hex|Hex|https://hex.tech/|W|f|Team data notebooks that become apps.|Data and questions|Analysis and shareable apps|Open a template.|Made for data teams.
+deepnote|Deepnote|https://deepnote.com/|W|f|Shared data notebooks with AI help.|Data files|Charts and code|Ask it to chart a CSV.|Some coding helps.
+powerbi|Microsoft Power BI|https://www.microsoft.com/en-us/power-platform/products/power-bi|D|f|Business dashboards.|Spreadsheets or databases|Interactive dashboards|Chart revenue by month.|Sharing usually needs a license.
+tableau|Tableau|https://www.tableau.com/|D|u|Professional charts and dashboards.|A data file|Interactive charts|Try the free Tableau Public version.|Tableau Public posts are visible to everyone.
+datawrapper|Datawrapper|https://www.datawrapper.de/|W|f|Clean charts, maps and tables for publishing.|A small table|A chart or map to share|Paste ten rows and pick a chart.|Not an AI tool.
+flourish|Flourish|https://flourish.studio/|W|f|Animated charts and maps.|A spreadsheet|An animated visual|Make a bar chart race.|Free projects are public.
+duckdb|DuckDB|https://duckdb.org/|S|o|Very fast search over huge data files.|Large CSV files|Query results|Have an AI write the query for you.|For large data; uses SQL.
+orange|Orange|https://orangedatamining.com/|D|o|Machine learning by connecting boxes, no code.|A spreadsheet|Predictions and charts|Run a sample workflow.|Computer only.
+kepler|kepler.gl|https://kepler.gl/|W|o|Beautiful maps from big location files.|A CSV with coordinates|An interactive map|Drop in a list of jobsites.|Works best on a computer.
+felt|Felt|https://felt.com/|W|u|Team mapping with AI that builds maps and map apps.|Map files or a request|A shared live map|Upload a spreadsheet of locations.|Business pricing.
+googleearth|Google Earth|https://earth.google.com/web/|W|f|See any site in 3D from above, and measure it.|An address|Satellite and 3D views|Measure a warehouse roof.|Images may be a few years old.
+mymaps|Google My Maps|https://www.google.com/maps/d/|W|f|Make a custom pin map from a list.|Addresses or a spreadsheet|A shareable pin map|Pin every job from last year.|Not an AI tool.
+storymaps|ArcGIS StoryMaps|https://storymaps.arcgis.com/|W|f|Scrolling stories that mix maps, photos and text.|Photos, text and places|A map story page|Tell the story of one road trip.|Business use needs a license.
+arcgis|ArcGIS Online|https://www.arcgis.com/|W|u|Professional mapping in the browser.|Map layers|Maps, apps and analysis|Browse its public maps.|Paid for real work.
+earthengine|Google Earth Engine|https://earthengine.google.com/|W|f|Decades of satellite images, ready to analyze.|A place and time range|Change-over-time maps|Watch a city grow in Timelapse.|Needs coding; business use is paid.
+copernicus|Copernicus Browser|https://browser.dataspace.copernicus.eu/|W|f|Fresh free satellite photos of anywhere.|A place and date|Recent satellite images|Look up this month's view of a lake.|Not sharp enough to see cars.
+batchgeo|BatchGeo|https://batchgeo.com/|W|f|Paste addresses, get a map.|A list of addresses|A pin map|Paste 20 customer addresses.|Free maps aren't private.
+geojsonio|geojson.io|https://geojson.io/|W|o|Draw shapes on a map and save the file.|Clicks on a map|A GeoJSON file|Outline a property.|Not an AI tool.
+mapshaper|Mapshaper|https://mapshaper.org/|W|o|Shrinks and converts map files.|A map file|A smaller, cleaner file|Simplify a state outline.|Not an AI tool.
+maplibre|MapLibre|https://maplibre.org/|S|o|Free map engine for your own websites.|Map data and code|An interactive web map|Have an AI build a one-page map.|For building your own apps.
+osm|OpenStreetMap|https://www.openstreetmap.org/|W|o|The free map of the world anyone can use.|A place|Map data|Look up a town and export it.|Not an AI tool.
+umap|uMap|https://umap.openstreetmap.fr/en/|W|o|Free custom maps on OpenStreetMap.|Pins and shapes|A shareable map|Mark favorite trailheads.|Not an AI tool.
+optimoroute|OptimoRoute|https://optimoroute.com/|W|u|Finds the best order for many stops.|Addresses and time windows|An efficient route|Plan a five-stop service day.|Paid after the trial.
+grammarly|Grammarly|https://www.grammarly.com/|W|f|Fixes spelling, grammar and tone wherever you type.|Your writing|Corrected text|Run a bid email through it.|Don't accept every suggestion.
+quillbot|QuillBot|https://quillbot.com/|W|f|Rewords, summarizes and checks grammar.|A paragraph|A clearer version|Reword one awkward sentence.|Free text length is limited.
+languagetool|LanguageTool|https://languagetool.org/|W|f|Grammar checker for many languages.|Your writing|Corrections|Check an email.|Free checks have limits.
+hemingway|Hemingway Editor|https://hemingwayapp.com/|W|f|Shows which sentences are too long or hard.|Your writing|Highlighted fixes|Paste a job proposal.|AI rewriting is paid.
+wordtune|Wordtune|https://www.wordtune.com/|W|f|Offers several ways to say a sentence.|A sentence|Alternative wordings|Make a blunt email friendlier.|Daily limits when free.
+deeplwrite|DeepL Write|https://www.deepl.com/write|W|f|Polishes writing and tone.|A paragraph|A smoother version|Try the business tone.|Free text length is limited.
+sudowrite|Sudowrite|https://www.sudowrite.com/|W|u|Built for novels and stories.|A scene or idea|Drafts, descriptions and plot ideas|Describe one setting.|Paid after the trial.
+novelcrafter|Novelcrafter|https://www.novelcrafter.com/|W|u|Plan and write a book while tracking characters.|Story notes|An organized draft|Build two character cards.|Paid; may need your own AI key.
+prowritingaid|ProWritingAid|https://prowritingaid.com/|W|f|Deep style reports for long writing.|A chapter|A detailed edit report|Run one chapter.|Free word count is limited.
+jasper|Jasper|https://www.jasper.ai/|W|u|Marketing writing in a company's voice.|A brief and brand details|Ads, emails and posts|Draft a campaign.|Business pricing.
+copyai|Copy.ai|https://www.copy.ai/|W|u|Sales and marketing copy workflows.|A product and audience|Emails and ads|Draft a cold email.|Aimed at sales teams.
+buffer|Buffer|https://buffer.com/|W|f|Writes and schedules social posts.|A post idea|Scheduled posts|Turn a job photo into three posts.|The free plan covers a few accounts.
+notion|Notion|https://www.notion.com/|W|f|Notes, documents and databases with AI.|Notes|Organized pages and answers|Make a job notes page.|Full AI features need a paid plan.
+khanmigo|Khanmigo|https://www.khanmigo.ai/|W|u|Khan Academy's tutor that guides instead of just answering.|A school question|Step-by-step coaching|Ask for help with fractions.|Aimed at students.
+khan|Khan Academy|https://www.khanacademy.org/|W|o|Free lessons in math, science and more.|A subject|Lessons and practice|Brush up on electricity basics.|Not mainly an AI tool.
+quizlet|Quizlet|https://quizlet.com/|W|f|Flashcards and practice tests from your notes.|Notes or a topic|Flashcards and quizzes|Make cards for an exam chapter.|Some modes are paid.
+anki|Anki|https://apps.ankiweb.net/|D|o|Flashcards that come back right before you forget.|Cards you or an AI write|Daily review|Have Claude write 20 cards to import.|The iPhone app is a paid download.
+knowt|Knowt|https://knowt.com/|W|f|Turns notes and videos into flashcards.|Notes, a PDF or a video|Flashcards and practice tests|Paste one chapter.|Check the answers.
+studyfetch|StudyFetch|https://www.studyfetch.com/|W|f|Builds a tutor from your own study material.|PDFs, slides or recordings|Notes, quizzes and a tutor|Upload one chapter.|The free tier is small.
+youlearn|YouLearn|https://www.youlearn.ai/|W|f|Learn from any video or PDF with a tutor beside it.|A video link or PDF|Summaries, chat and quizzes|Paste a how-to video.|Free uploads are limited.
+duolingo|Duolingo|https://www.duolingo.com/|W|f|Language lessons, with AI conversation on the top plan.|A few minutes a day|Language practice|Do five minutes of Spanish.|AI calls need the top plan.
+speak|Speak|https://www.speak.com/|A|u|Practice speaking a language out loud with AI.|Your voice|Speaking practice and corrections|Try a jobsite conversation.|Mostly paid.
+brilliant|Brilliant|https://brilliant.org/|W|u|Hands-on lessons in math, logic and how AI works.|A few minutes a day|Interactive lessons|Try the electricity course.|Mostly paid.
+magicschool|MagicSchool|https://www.magicschool.ai/|W|f|Lesson and worksheet tools for teachers.|A topic and grade|Lesson plans and quizzes|Build a one-page safety quiz.|Made for schools.
+anthropicacademy|Anthropic Academy|https://anthropic.skilljar.com/|W|f|Free courses on using Claude well.|Your time|Lessons and certificates|Start with the beginner AI course.|Some courses are for developers.
+elementsofai|Elements of AI|https://www.elementsofai.com/|W|f|Free plain-English introduction to AI.|Your time|A basic understanding of AI|Read chapter one.|Covers ideas, not the newest tools.
+deeplearningai|DeepLearning.AI|https://www.deeplearning.ai/|W|f|Short AI courses, from beginner to builder.|Your time|Course lessons|Take AI for Everyone.|Many courses involve code.
+jobber|Jobber|https://www.getjobber.com/|W|u|Quotes, scheduling and invoices for service businesses.|Customer and job details|Quotes, schedules and invoices|Send yourself a test quote.|Monthly subscription.
+housecallpro|Housecall Pro|https://www.housecallpro.com/|W|u|Runs a home-service business from a phone.|Job details|Scheduling, invoices and payments|Compare the trial with Jobber.|Monthly subscription.
+quoteiq|QuoteIQ|https://myquoteiq.com/|W|u|Estimates from photos, plus customer tracking.|Jobsite photos|A draft estimate|Try one finished job and compare.|Check every number yourself.
+handoff|Handoff|https://www.handoff.ai/|W|u|AI estimates and proposals for remodelers.|A job description, photos or voice|A priced estimate|Describe a job you already priced.|Built for remodeling; check prices.
+buildxact|Buildxact|https://www.buildxact.com/|W|f|Takeoffs, estimates and job management for builders.|Plans and prices|Estimates and schedules|Try the free plan with one drawing.|Built for home builders.
+togal|Togal.AI|https://www.togal.ai/|W|u|Measures and counts from commercial floor plans.|PDF plans|Areas and counts|Run one warehouse plan in the trial.|Expensive; check the counts.
+stackct|STACK|https://www.stackct.com/|W|f|Cloud takeoff and estimating.|PDF plans|Measurements and bids|Measure one plan in the free version.|Full features are paid.
+kreo|Kreo|https://www.kreo.net/|W|u|Lower-cost AI takeoff from drawings.|PDF plans|Measurements and quantities|Test one print.|Check the scale first.
+companycam|CompanyCam|https://companycam.com/|A|u|Jobsite photos sorted by address, with AI reports.|Phone photos|Organized photos and reports|Document one install start to finish.|Monthly subscription.
+safetyculture|SafetyCulture|https://safetyculture.com/|W|f|Digital inspections and safety checklists.|A checklist or description|Inspection forms and reports|Generate a scissor lift checklist.|Compare it with your required forms.
+fieldwire|Fieldwire|https://www.fieldwire.com/|W|f|Drawings, tasks and punch lists in the field.|Plans and tasks|Marked-up plans and reports|Drop three pins on one plan.|Free plan limits.
+hubspot|HubSpot|https://www.hubspot.com/|W|f|Free customer list with AI email help.|Contacts and deals|A sales pipeline and drafts|Add five contacts.|Paid tiers climb fast.
+quickbooks|QuickBooks|https://quickbooks.intuit.com/|W|u|Bookkeeping with AI that sorts expenses.|Bank and card activity|Books, invoices and reports|Compare it with how you do books now.|Have your tax preparer review it.

@@ -8,7 +8,7 @@ tool('chat','ChatGPT','https://chatgpt.com/','General reasoning, writing, data a
 tool('claude','Claude','https://claude.ai/','Writing, reasoning and code assistance.')
 tool('gemini','Gemini','https://gemini.google.com/','Multimodal assistant, writing and analysis.')
 tool('runway','Runway','https://app.runwayml.com/','Generative video and visual editing.')
-tool('kling','Kling AI','https://klingai.com/','Image-to-video and text-to-video generation.')
+tool('kling','Kling AI','https://kling.ai/','Image-to-video and text-to-video generation.')
 tool('luma','Luma Dream Machine','https://dream-machine.lumalabs.ai/','Generate and animate video.')
 tool('pika','Pika','https://pika.art/','Short AI video generation and effects.')
 tool('capcut','CapCut','https://www.capcut.com/','Video editing, captions and phone-friendly workflow.')
@@ -29,11 +29,11 @@ tool('udio','Udio','https://www.udio.com/','Original music generation.')
 tool('replit','Replit','https://replit.com/','Build, test and deploy software.')
 tool('bolt','Bolt','https://bolt.new/','Browser-based AI app prototyping.')
 tool('lovable','Lovable','https://lovable.dev/','Build web applications from descriptions.')
-tool('cursor','Cursor','https://cursor.com/','AI-assisted code editing.','Download')
+tool('cursor','Grok Build (was Cursor)','https://cursor.com/','Code editor with built-in AI agents. Renamed from Cursor in November 2026.','Download')
 tool('v0','v0','https://v0.app/','Generate web UI and app prototypes.')
 tool('github','GitHub Copilot','https://github.com/features/copilot','AI coding assistance.')
 tool('perplex','Perplexity','https://www.perplexity.ai/','Web research with cited sources.')
-tool('notebook','NotebookLM','https://notebooklm.google.com/','Source-grounded document notebooks.')
+tool('notebook','Gemini Notebook (NotebookLM)','https://notebooklm.google.com/','Source-grounded document notebooks.')
 tool('elicit','Elicit','https://elicit.com/','Research paper discovery and evidence synthesis.')
 tool('consensus','Consensus','https://consensus.app/','Search research literature.')
 tool('scite','Scite','https://scite.ai/','Research citations and context.')
@@ -68,7 +68,6 @@ tool('framer','Framer','https://www.framer.com/','Design and publish websites.')
 tool('heygen','HeyGen','https://www.heygen.com/','Avatar and translated video creation.')
 tool('synthesia','Synthesia','https://www.synthesia.io/','AI presenter and training video creation.')
 tool('opust','OpusClip','https://www.opus.pro/','Clip longer videos into shorts.')
-tool('remove','remove.bg','https://www.remove.bg/','Remove image backgrounds.')
 tool('photopea','Photopea','https://www.photopea.com/','Browser image editor.')
 tool('d-id','D-ID','https://www.d-id.com/','Talking avatar videos.')
 tool('word','Microsoft Copilot','https://copilot.microsoft.com/','General assistant and productivity workflows.')
@@ -117,7 +116,7 @@ Create a book cover|ideogram,chat,canva
 Generate accurate text inside images|ideogram,chat
 Design apparel artwork|ideogram,chat,firefly
 Create a logo concept|ideogram,canva
-Remove an image background|remove,photoroom
+Remove an image background|photoroom,canva
 Replace a product photo background|photoroom,firefly
 Expand an image beyond its edges|firefly,chat
 Remove an unwanted object|firefly,photopea
@@ -338,9 +337,25 @@ for c in cats:
  for title,keys,detail,proof in additions.get(c['id'],[]):
   c['capabilities'].append(dict(title=title,tools=keys,detail=detail,proof=proof))
 ROOT=Path(__file__).resolve().parents[2]
+# Extra tools and jobs live in two plain text files so they are easy to edit.
+HERE=Path(__file__).resolve().parent
+MODES={'W':'Web','D':'Download','S':'Local setup','A':'Phone app'}
+for line in (HERE/'more-tools.txt').read_text().splitlines():
+ if not line or line[0]=='#':continue
+ k,n,u,m,price,d=line.split('|')[:6]
+ assert k not in tools,k
+ tool(k,n,u,d,MODES[m]);tools[k]['price']=price
+byid={c['id']:c for c in cats}
+for line in (HERE/'more-tasks.txt').read_text().splitlines():
+ if not line or line[0]=='#':continue
+ cid,title,keys=line.split('|');keys=keys.split(',')
+ assert all(k in tools for k in keys),(title,keys)
+ cap=next((c for c in byid[cid]['capabilities'] if c['title']==title),None)
+ # New jobs go at the end: saved bookmarks are stored by position.
+ if cap is None:byid[cid]['capabilities'].append({'title':title,'tools':keys,'detail':''})
+ else:cap['tools']+=[k for k in keys if k not in cap['tools']]
+unused=set(tools)-{k for c in cats for x in c['capabilities'] for k in x['tools']}
+assert not unused,unused
 p=ROOT/'launchpad';p.mkdir(exist_ok=True)
 p.joinpath('catalog.js').write_text('window.CATALOG='+json.dumps({'tools':tools,'categories':cats},ensure_ascii=False,separators=(',',':'))+';')
 print(len(tools),sum(len(c['capabilities']) for c in cats),len(cats))
-# Keep the existing deep directory available as a secondary search source, stripping images and unnecessary bulk.
-d=json.load(open(ROOT/'deep-library.json'))
-p.joinpath('directory.json').write_text(json.dumps([{'n':x.get('n'),'u':x.get('u'),'d':x.get('d'),'c':x.get('c'),'t':x.get('t'),'s':x.get('s'),'i':x.get('i')} for x in d],ensure_ascii=False,separators=(',',':')))

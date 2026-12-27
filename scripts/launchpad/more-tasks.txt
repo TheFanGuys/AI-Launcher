@@ -1,0 +1,281 @@
+# category|job|tools.  Same job title as an existing one = tools are added to it. New titles are added at the end.
+video|Turn an image into video|pika,hailuo,higgsfield,flow
+video|Generate video from text|flow,seedance,hailuo,wan,pixverse,metaai
+video|Create a product commercial|higgsfield,invideo,flow
+video|Animate a mascot|vidu,hailuo
+video|Extend a video shot|flow,kling
+video|Create cinematic camera motion|higgsfield,seedance,flow
+video|Generate B-roll from a prompt|flow,hailuo,wan
+video|Create a storyboard|gemini,flow
+video|Dub a video into another language|captions,veed
+video|Create auto captions|captions,veed,kapwing,clipchamp
+video|Extract social clips from long footage|descript,veed,kapwing
+video|Edit video by editing a transcript|riverside,veed
+video|Create a looping social video|pixverse,canva
+video|Color-grade footage|capcut
+video|Upscale and polish footage|topaz,krea
+video|Create a training video|invideo,clipchamp
+video|Make a full video from one prompt|invideo,capcut,canva
+video|Add fun effects and trending styles|pika,pixverse,higgsfield
+video|Edit video for free on a computer|resolve,clipchamp,kdenlive
+video|Build motion graphics with an AI assistant|hyperframes,claudecode
+video|Run a video model on your own PC|ltx,hunyuanvideo,wan,comfy
+image|Generate a photorealistic image|gemini,flux,leonardo,krea,grok,metaai
+image|Make a comic panel|gemini,leonardo
+image|Create a book cover|midjourney,adobeexpress
+image|Generate accurate text inside images|gemini,recraft
+image|Design apparel artwork|kittl,recraft
+image|Create a logo concept|looka,recraft,kittl
+image|Remove an image background|canva,picsart,pixlr,adobeexpress
+image|Replace a product photo background|gemini,picsart,canva
+image|Expand an image beyond its edges|photoshop,canva
+image|Remove an unwanted object|gemini,photoshop,picsart,lightroom
+image|Restore an old photograph|gemini,topaz,picsart
+image|Upscale a low-resolution photo|topaz,krea,picsart
+image|Generate a poster|adobeexpress,kittl,msdesigner
+image|Make a consistent character reference sheet|gemini,leonardo
+image|Generate an architectural concept|gemini,krea
+image|Create a product mockup|gemini,kittl
+image|Generate an infographic|chat,gemini
+image|Design a thumbnail|adobeexpress,chat
+image|Make a seamless pattern|recraft,leonardo
+image|Build reusable image workflows|krea,invoke
+image|Create stickers and decals|kittl,vectorizer,msdesigner
+image|Turn a logo or drawing into vector art|vectorizer,recraft,illustrator
+image|Fix lighting, color and noise in photos|lightroom,luminar,topaz,photoshop
+image|Edit photos for free|photopea,gimp,pixlr,krita
+image|Make art or characters with free credits|leonardo,krea,msdesigner,gemini
+image|Run an image model on your own PC|comfy,invoke,drawthings
+voice|Generate natural narration|murf,speechify,wellsaid,fishaudio,aistudio
+voice|Design an original character voice|hume,fishaudio
+voice|Create multi-character dialogue|aistudio,hume
+voice|Generate speech in another language|fishaudio,murf,cartesia
+voice|Create consensual voice replicas|fishaudio,resemble,descript
+voice|Transcribe a voice memo|turboscribe,macwhisper,whispercpp
+voice|Transcribe a meeting|fireflies,fathom,granola
+voice|Clean noisy spoken audio|auphonic,cleanvoice,isolator
+voice|Summarize a conversation transcript|gemini,notebook
+voice|Generate local offline speech|kokoro,chatterbox
+voice|Create podcast narration|podcastle,riverside,notebook
+voice|Turn written notes into spoken audio|speechify,murf,notebook
+voice|Remove shop or fan noise from speech|adobepod,auphonic,krisp
+voice|Talk instead of typing|wispr,chat,gemini
+voice|Listen to documents and web pages|speechify,eleven,notebook
+voice|Block background noise on live calls|krisp
+voice|Record and edit a podcast|riverside,podcastle,descript,adobepod,cleanvoice
+voice|Build a phone or voice agent|cartesia,eleven,hume
+music|Generate an original song|elevenmusic,flowmusic,mureka,boomy
+music|Generate instrumental background music|soundraw,mubert,loudly,soundful,stableaudio,flowmusic
+music|Create an original cinematic score|aiva,elevenmusic,stableaudio
+music|Generate a short original jingle|elevenmusic,mureka,flowmusic
+music|Create a sound effect from text|stableaudio,elevenmusic,freesound
+music|Generate industrial ambience|stableaudio,freesound
+music|Create footsteps or Foley effects|stableaudio,freesound
+music|Clean noisy recordings|auphonic,isolator
+music|Edit a soundtrack to fit video|soundraw,capcut
+music|Normalize dialogue and music levels|auphonic
+music|Generate original ambient music|mubert,stableaudio,loudly
+music|Remove vocals or split a song into parts|moises,lalal,uvr,bandlab
+music|Master a finished song|landr,bandlab
+music|Record and mix your own music|bandlab,audacity,landr
+music|Practice along with a song|moises,bandlab
+music|Write lyrics|chat,claude,suno
+music|Get music as MIDI to edit yourself|aiva,mureka
+music|Make music on your own PC|acestep,musicgen
+build|Build a website from a description|durable,framer,base44,claude
+build|Build a mobile-friendly web app|base44,emergent,claude,softr
+build|Generate a polished UI prototype|stitch,lovable
+build|Redesign an existing website|claudecode,stitch
+build|Build a personal dashboard|lovable,claude,base44
+build|Create a browser game|claude,aistudio,lovable
+build|Build a calculator|claude,gemini,aistudio
+build|Generate a responsive landing page|lovable,durable
+build|Create an offline-first PWA|claudecode,codex
+build|Analyze an existing codebase|claudecode,codex,antigravity,devin
+build|Find and fix a software bug|claudecode,codex,windsurf,devin
+build|Write automated code tests|claudecode,codex,cline
+build|Build a browser extension|claudecode,codex
+build|Build an API prototype|claudecode,codex
+build|Build a custom form builder|lovable,base44
+build|Deploy a website|durable,bolt
+build|Build a mockup from a screenshot|stitch,claude
+build|Build an iPhone or Android app|rork,flutterflow,emergent,replit
+build|Turn a spreadsheet into an app|glide,softr,airtable
+build|Build a complex app without code|bubble,base44,flutterflow
+build|Use a free, open-source coding agent|opencode,cline,aider
+build|Hand off a whole coding job|devin,claudecode,codex,antigravity
+research|Research a topic with sources|claude,genspark,grok,manus
+research|Find original research papers|consensus,googlescholar,scispace,openalex,pubmed
+research|Compare evidence across studies|scispace,scite
+research|Check how a paper has been cited|googlescholar,litmaps
+research|Build a source-grounded research notebook|zotero,claude
+research|Ask questions across several reports|claude,humata
+research|Compare competing claims|grok,chat
+research|Trace a quote to its origin|archiveorg,googlescholar
+research|Extract a bibliography|zotero
+research|Find a data source|googlescholar,openalex
+research|Compare products and specifications|gemini,genspark,claude
+research|Find a primary-source document|archiveorg,googlescholar
+research|Plan a systematic literature search|researchrabbit,litmaps
+research|Map how papers connect|connectedpapers,researchrabbit,litmaps
+research|Understand a hard paper in plain English|scispace,claude,notebook
+research|Send an agent to do the digging|manus,genspark,chat,gemini
+research|Look up health and supplement studies|pubmed,consensus,elicit
+research|Find an old book, manual or web page|archiveorg
+research|Compare AI models|arena,artificialanalysis
+documents|Ask questions about a PDF|chatpdf,askyourpdf,humata,adobe
+documents|Extract text from scanned pages|gemini,ilovepdf,docling
+documents|Summarize a book chapter|chatpdf,gemini
+documents|Create a professional report|gemini,genspark
+documents|Translate a document|chat,claude
+documents|Extract tables from a PDF|claude,docling,nanonets
+documents|Turn notes into a presentation|beautifulai,pitch,claude,genspark
+documents|Build a printable checklist|claude
+documents|Create a fillable form concept|claude
+documents|Create a searchable text archive|stirling,docling,pinpoint
+documents|Extract entities from a report|gemini
+documents|Make an audio overview of sources|speechify
+documents|Turn text into flashcards|quizlet,knowt
+documents|Search handwriting in archived documents|transkribus,gemini
+documents|Edit, merge, sign or shrink a PDF|adobe,pdfgear,smallpdf,ilovepdf
+documents|Pull data from invoices and receipts|nanonets,claude,chat
+documents|Read old handwriting|transkribus,gemini,chat
+documents|Work on PDFs privately|stirling,pdfgear,anythingllm
+3d|Generate a 3D object from text|rodin,sloyd
+3d|Generate a 3D object from an image|hitem3d,rodin,hunyuan3d,trellis
+3d|Create a low-poly concept model|sloyd
+3d|Generate a textured 3D asset|rodin,hitem3d
+3d|Build an interactive 3D scene|spline,claude
+3d|Create a 3D product visualization|spline
+3d|Draft a 3D model for printing|hitem3d,tripo,tinkercad
+3d|Visualize an interior design concept|gemini,polycam
+3d|Prototype a spatial layout|polycam,claude
+3d|Create 3D game assets|sloyd,rodin
+3d|Design a part with exact measurements|zoo,adam,fusion,onshape,freecad
+3d|Have an AI write a printable part|openscad,claude,zoo
+3d|Learn CAD from scratch|tinkercad,onshape,fusion
+3d|Scan a real object or room with a phone|polycam,kiri
+3d|Turn a photo into a place you can walk through|worldlabs
+3d|Find ready-made 3D models and textures|sketchfab,polyhaven
+3d|Make 3D models on your own PC|hunyuan3d,trellis,blender
+automation|Automate a recurring report|gumloop,activepieces
+automation|Send a summary when an email arrives|lindy,gumloop,make
+automation|Route documents by category|gumloop,powerautomate
+automation|Connect a form to a spreadsheet|n8n,activepieces,airtable
+automation|Build a human-reviewed AI workflow|sim,relevance
+automation|Build an AI assistant for a knowledge base|copilotstudio,anythingllm
+automation|Create a retrieval-augmented chatbot|langflow,sim
+automation|Schedule a data collection workflow|browseruse,gumloop
+automation|Extract structured data from emails|zapier,lindy
+automation|Prototype a multi-step agent|langflow,crewai,sim,relevance
+automation|Generate draft customer responses|lindy,gemini
+automation|Connect approved business apps|powerautomate,n8n
+automation|Create a recurring inventory workflow|airtable
+automation|Get an AI assistant for email and calendar|lindy,gemini,word
+automation|Let AI use websites for you|manus,browseruse,chat
+automation|Build a team of AI agents|crewai,relevance,lindy
+automation|Automate your phone and smart home|ifttt
+automation|Connect sensors and equipment|nodered,n8n
+automation|Run automations on your own server|n8n,activepieces,nodered,langflow
+local|Run an AI chat model on a phone|edgegallery,locallyai,offgrid
+local|Run a local AI model on a computer|jan,msty,llamacpp,koboldcpp
+local|Compare small language models|msty
+local|Find a downloadable GGUF model|lmstudio
+local|Build a private local AI interface|librechat,localai
+local|Create local AI images|invoke,drawthings
+local|Generate speech without internet|kokoro,chatterbox
+local|Transcribe speech locally|whispercpp,macwhisper,offgrid
+local|Explore open-weight models|ollama,lmstudio
+local|Experiment with local model settings|koboldcpp,jan
+local|Chat with your own files privately|anythingllm,openweb,lmstudio
+local|Set up a home AI server|localai,openweb,ollama,librechat
+local|Make images offline on an iPhone|drawthings,offgrid
+local|Make music or video on your own PC|acestep,ltx,comfy
+data|Analyze a spreadsheet|julius,claude,excel,sheets,quadratic
+data|Generate a chart from a dataset|julius,datawrapper,flourish,claude
+data|Clean messy CSV data|quadratic,julius
+data|Find duplicate records|excel,sheets
+data|Generate a statistical summary|julius,powerdrill
+data|Explore a public dataset|julius,duckdb
+data|Build a data dashboard|powerbi,tableau,hex,claude
+data|Check a mathematical calculation|claude
+data|Create a business cost comparison|excel,sheets
+data|Extract structured data from text|numerous,gemini
+data|Build a visual timeline from data|flourish,claude
+data|Generate a reusable Python notebook|deepnote,hex
+data|Write a spreadsheet formula|formulabot,chat,excel,sheets
+data|Fill in or sort rows with AI|numerous,sheets,airtable
+data|Make animated charts|flourish,claude
+data|Search a huge data file|duckdb,claude
+data|Predict trends without code|orange,julius
+maps|Build an interactive map|claude,felt,maplibre
+maps|Visualize locations from coordinates|kepler,mymaps,felt
+maps|Import and inspect GeoJSON|geojsonio,mapshaper,kepler
+maps|Create a route visualization|mymaps,kepler
+maps|Map population statistics|datawrapper,flourish,arcgis
+maps|Explore terrain and elevation data|googleearth,earthengine
+maps|Create a historical map concept|storymaps,claude
+maps|Build a map-based dashboard|felt,arcgis,claude
+maps|Pin a list of addresses on a map|mymaps,batchgeo,kepler
+maps|Plan the best order for many stops|optimoroute,mymaps
+maps|Look at a jobsite from above|googleearth,osm
+maps|See fresh satellite photos|copernicus,earthengine
+maps|Tell a story with maps and photos|storymaps,umap
+maps|Draw or edit map shapes|geojsonio,umap,mapshaper
+maps|Get free map data|osm,copernicus
+writing|Draft an email|gemini,grammarly,word
+writing|Rewrite a technical explanation|quillbot,deeplwrite,wordtune
+writing|Create social media copy|buffer,jasper,copyai
+writing|Write an editorial with sources|perplex,chat
+writing|Create a video script|gemini
+writing|Draft a job proposal|gemini,notion
+writing|Write product descriptions|jasper,copyai
+writing|Generate lesson plans|magicschool
+writing|Turn rough notes into finished prose|gemini,notion
+writing|Brainstorm alternative names|gemini
+writing|Write a press release|jasper
+writing|Create a prompt for another AI tool|gemini
+writing|Fix grammar and spelling|grammarly,languagetool,prowritingaid,quillbot
+writing|Make writing shorter and clearer|hemingway,wordtune,claude
+writing|Write a book or story|sudowrite,novelcrafter,claude
+writing|Translate a message|deepl,chat,gemini
+writing|Keep notes and documents organized|notion,notebook
+writing|Plan and schedule social posts|buffer,canva
+learn|Create a personalized tutor|claude,khanmigo,studyfetch
+learn|Explain an unfamiliar technical diagram|claude
+learn|Make practice questions from notes|quizlet,knowt,studyfetch
+learn|Generate a visual step-by-step guide|napkin,guidde
+learn|Create a training course outline|magicschool,chat
+learn|Simulate an interview|gemini
+learn|Create a study schedule|gemini
+learn|Generate an illustrated explainer|gemini,claude
+learn|Discuss a research paper|scispace,claude
+learn|Make flashcards that stick|anki,quizlet,knowt
+learn|Learn from a video or PDF|youlearn,notebook,gemini
+learn|Learn a language|duolingo,speak,chat
+learn|Learn math, science or electricity|khan,brilliant,wolfram
+learn|Learn how to use AI|anthropicacademy,elementsofai,deeplearningai
+business|Create an equipment comparison|claude,gemini
+business|Convert field notes into a service report|companycam,gemini
+business|Draft a project estimate template|excel,sheets
+business|Prepare a sales presentation|beautifulai,pitch
+business|Build a visual site survey form|safetyculture,claude
+business|Generate a parts inventory template|sheets,airtable
+business|Create a troubleshooting checklist|safetyculture,gemini
+business|Make an original brand campaign concept|jasper,adobeexpress
+business|Create meeting action items|fathom,fireflies
+business|Build a client onboarding workflow|hubspot,zapier
+business|Create a job tracking dashboard|airtable,claude
+business|Estimate a job from photos or a description|quoteiq,handoff,buildxact
+business|Measure and count from floor plans|togal,stackct,kreo
+business|Run quotes, scheduling and invoices|jobber,housecallpro,quoteiq
+business|Document a jobsite with photos|companycam,fieldwire,safetyculture
+business|Run safety inspections|safetyculture
+business|Manage drawings and punch lists|fieldwire
+business|Track customers and leads|hubspot,airtable
+business|Keep the books|quickbooks,claude
+business|Plan a multi-stop service route|optimoroute,mymaps
+documents|Extract tables from scanned forms|nanonets,gemini
+documents|Make a mind map of sources|napkin,claude
+image|Generate alternative ink palettes for vector art|recraft
+video|Edit an unwanted object out of existing video|flow
