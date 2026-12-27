@@ -46,3 +46,5 @@ dialog{box-shadow:inset 0 1px 0 var(--edge),var(--lift2);border-color:var(--lip)
 .tc-foot{position:relative;background:color-mix(in srgb,var(--panel) 88%,#0000);box-shadow:0 -10px 24px #221a4a12}.tc-foot .guide-primary{border-radius:14px;padding:14px 12px;font-size:16px}.tc-foot .tc-fav{border-radius:14px;padding:14px 12px;background:linear-gradient(180deg,var(--panel),var(--sub));box-shadow:inset 0 1px 0 var(--edge),0 1px 3px #221a4a1f;border-color:var(--lip)}.tc-foot .tc-fav.on{background:linear-gradient(180deg,#fff3cf,#ffe39a);color:#4d3500;border-color:#e0b13f}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}#toolcard::backdrop{animation:none}}
 .tc-body{padding-top:8px;-webkit-mask:linear-gradient(#0000,#000 14px);mask:linear-gradient(#0000,#000 14px)}
+/* Sideways phones and small tablets: the menu gets its own row so nothing runs off the edge */
+@media(min-width:551px) and (max-width:960px){header{flex-wrap:wrap;height:auto}header nav{order:3;flex:1 0 100%;min-width:0;margin:0;gap:4px;justify-content:space-between;overflow-x:auto}header nav button{flex:0 0 auto;padding:9px 8px;font-size:13px}header .theme{margin-left:auto}}
