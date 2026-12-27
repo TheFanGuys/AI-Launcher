@@ -69,3 +69,5 @@ dialog{box-shadow:inset 0 1px 0 var(--edge),var(--lift2);border-color:var(--lip)
 @media(max-width:360px){.job-tools{gap:5px}.job-logo .appicon{width:33px;height:33px}.job-logo:nth-child(5){display:none}}
 .dark .cap-icon svg{color:color-mix(in srgb,var(--accent) 55%,#fff);stroke:color-mix(in srgb,var(--accent) 55%,#fff)}.dark .job-cats .on .cap-icon svg{color:#6551e0;stroke:#6551e0}
 .job-launch{flex:none;white-space:nowrap;padding:0 16px}.job-act .fav-star{flex:none}.job-act>:first-child{line-height:1.3}
+.job-picks{grid-template-columns:minmax(0,1fr)}.job-act>:first-child{min-width:0;white-space:normal}
+@media(max-width:360px){.job-act{margin-left:0}.job-sheet{padding:14px}}
