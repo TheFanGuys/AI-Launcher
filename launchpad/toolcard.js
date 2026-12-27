@@ -10,7 +10,7 @@ toolCard.innerHTML='<div class="tc-head">'+appIcon(k)+'<div><h2 id="tc-name">'+e
 +'<h3>Good for</h3><div class="tc-chips">'+jobs.slice(0,5).map(x=>'<button data-card-task="'+x.id+'">'+escape(x.title)+'</button>').join('')+'</div>'
 +(same.length?'<h3>Similar tools</h3><div class="tc-same">'+same.map(o=>'<button class="mini-tool" data-tool-card="'+o+'">'+appIcon(o)+'<span>'+escape(tools[o].name)+'</span></button>').join('')+'</div>':'')
 +'<button class="tc-more" data-card-guide="'+k+'">Full guide and examples</button></div>'
-+'<div class="tc-foot"><button class="star '+(on?'on':'')+'" data-pin="'+k+'" aria-label="Pin '+escape(t.name)+'" aria-pressed="'+on+'">'+(on?'★':'☆')+'</button><a class="guide-primary" href="'+escape(t.url)+'" target="_blank" rel="noopener noreferrer">'+(get?'Get ':'Open ')+escape(t.name)+' ↗</a></div>';
++'<div class="tc-foot"><button class="tc-fav '+(on?'on':'')+'" data-fav="'+k+'" aria-pressed="'+on+'">Favorite</button><a class="guide-primary" href="'+escape(t.url)+'" target="_blank" rel="noopener noreferrer">'+(get?'Get ':'Open ')+escape(t.name)+' ↗</a></div>';
 if(!toolCard.open)toolCard.showModal();toolCard.querySelector('.tc-body').scrollTop=0;toolCard.querySelector('.guide-primary').focus({preventScroll:true})}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-tool-card],[data-card-guide],[data-card-task],.tc-close');
 if(e.target===toolCard||b?.classList.contains('tc-close'))toolCard.close();
