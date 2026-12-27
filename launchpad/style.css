@@ -20,3 +20,7 @@
 .quick-row{align-items:start}.quick-tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:12px 6px}.quick-tools .mini-tool{min-width:0}
 .name-tile{display:grid;place-items:center;width:100%;height:100%;padding:16px;text-align:center;font-size:24px;font-weight:800;line-height:1.1;letter-spacing:-.03em;color:#fff;background:linear-gradient(145deg,hsl(var(--hue) 44% 26%),hsl(calc(var(--hue) + 40) 52% 39%))}
 @media(max-width:550px){.tool-wall{grid-template-columns:1fr 1fr;gap:7px}.wall-tool{flex-direction:column;gap:7px;padding:10px}.quick-row{grid-template-columns:1fr}.quick-tools{grid-template-columns:repeat(4,1fr)}.quick-title strong{font-size:16px}}
+
+.appicon{position:relative;overflow:hidden}.appicon b{font:inherit}.appicon .logo{position:absolute;inset:0;width:100%;height:100%;padding:14%;object-fit:contain;opacity:0}.appicon.has-logo{background:#fff}.appicon.has-logo .logo{opacity:1}.appicon.has-logo b{visibility:hidden}
+.name-tile{align-content:center;gap:12px}.name-tile .appicon{width:64px;height:64px;border-radius:16px;font-size:30px;background:#fff}
+#pinned .appicon .logo{left:50%;top:50%;right:auto;bottom:auto;width:72%;height:72%;padding:0;transform:translate(-50%,-50%)}

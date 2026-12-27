@@ -4,7 +4,11 @@ const paths={video:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m1
 const icon=c=>'<span class="cap-icon" style="--accent:'+c.accent+'"><svg viewBox="0 0 24 24">'+paths[c.icon]+'</svg></span>';
 const symbol={chat:'◉',claude:'✳',gemini:'✦',runway:'R',eleven:'Ⅱ',replit:'▰',kling:'K',luma:'◈',suno:'♪',udio:'♫',perplex:'⌗',notebook:'▤',bolt:'ϟ',cursor:'◩',canva:'C',ideogram:'i',mesh:'⬡',comfy:'▣',midjourney:'◬',pocket:'P',n8n:'⎇',hugging:'H'};
 const colors={chat:'#168767',claude:'#bd6d4a',gemini:'#6275ce',runway:'#171717',eleven:'#27272a',replit:'#ec7128',suno:'#bc5683',bolt:'#4667e9',perplex:'#277d83',notebook:'#4d78d6'};
-const appIcon=k=>'<span class="appicon" style="color:'+(colors[k]||'#6551af')+'">'+escape(symbol[k]||tools[k].name[0])+'</span>';
+// Real company logo, with the old letter showing until it loads or if there is none.
+const appIcon=k=>'<span class="appicon" style="color:'+(colors[k]||'#6551af')+'">'+(window.LOGOS?.[k]?'<img class="logo" src="'+escape(LOGOS[k])+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">':'')+'<b>'+escape(symbol[k]||tools[k].name[0])+'</b></span>';
+// Tiny images are the generic globe that means "no logo found", so keep the letter for those.
+document.addEventListener('load',e=>{const i=e.target;if(i.classList?.contains('logo')){if(i.naturalWidth&&i.naturalWidth<=16&&!i.src.endsWith('.svg'))i.remove();else i.parentElement.classList.add('has-logo')}},true);
+document.addEventListener('error',e=>{if(e.target.classList?.contains('logo'))e.target.remove()},true);
 function read(key,def){try{return JSON.parse(localStorage.getItem(key))??def}catch{return def}}function write(key,val){try{localStorage.setItem(key,JSON.stringify(val))}catch{}}
 let favorites=read('launchpad-pins',['chat','claude','runway','eleven','replit','gemini']).filter(k=>tools[k]),capBookmarks=read('launchpad-caps',[]),view='home',catId='',directory=[],dirLoaded=false,dirFilter='',limit=40,searchTimer;
 if(read('launchpad-dark',false))document.documentElement.classList.add('dark');

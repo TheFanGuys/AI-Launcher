@@ -1,7 +1,7 @@
 const {guides,shelves}=EXPLORE;
 const taskLookup=Object.fromEntries(Object.keys(tools).map(k=>[k,flatten.filter(x=>x.tools.includes(k))]));
 // Older tools have an illustrated example; newer ones show their website, or a name tile.
-const nameTile=k=>{let h=0;for(const ch of tools[k].name)h=(h*31+ch.charCodeAt(0))%360;return '<span class="name-tile" style="--hue:'+h+'">'+escape(tools[k].name)+'</span>'};
+const nameTile=k=>{let h=0;for(const ch of tools[k].name)h=(h*31+ch.charCodeAt(0))%360;return '<span class="name-tile" style="--hue:'+h+'">'+appIcon(k)+escape(tools[k].name)+'</span>'};
 function toolArt(k){const t=tools[k],g=guides[k];return g.sample?'<img src="'+escape(g.sample)+'" alt="Illustrative example of a possible '+escape(t.name)+' workflow" loading="lazy"><span class="sample-label">Example concept</span>':g.screenshot?'<img src="'+escape(g.screenshot)+'" alt="'+escape(t.name)+' website" loading="lazy"><span class="sample-label">Their website</span>':nameTile(k)}
 function visualCard(k){
  const t=tools[k],g=guides[k];
