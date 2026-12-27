@@ -49,7 +49,7 @@
 #dock .dock-label{display:block;position:absolute;top:-13px;left:18px;padding:4px 12px;border-radius:20px;background:#ffd257;color:#2a1b57;font-size:12px;line-height:1.35;box-shadow:0 3px 9px #0003;white-space:nowrap}
 #pinned{gap:8px}#pinned .pin-tool{flex:none;background:#ffffff24;color:#fff;border-radius:13px;padding:6px 12px 6px 6px;font-size:13px;gap:8px}#pinned .pin-tool:hover{background:#ffffff3d}#pinned .pin-tool:active{transform:scale(.96)}#pinned .appicon{width:36px;height:36px;border-radius:10px;font-size:18px;background:#fff;border:0}#pinned .tag{color:#eee7ff;align-self:center}
 #dock #dock-edit{background:#fff;color:#4a30b8;border:0;border-radius:13px;padding:0 14px;min-height:48px;font-size:14px;font-weight:800}
-#dock button:focus-visible{outline-color:#ffd257}
+#dock button:focus-visible,#dock a:focus-visible{outline-color:#ffd257}
 body{padding-bottom:135px}
 #dock .dock-label strong{color:inherit}#toast{bottom:124px}
 @media(max-width:550px){#dock{padding:15px 8px 8px}#pinned{gap:4px}#pinned .pin-tool{flex-direction:column;width:62px;gap:4px;padding:6px 3px 5px;font-size:10.5px;line-height:1.2;background:#ffffff1c}#pinned .pin-label{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#pinned .appicon{width:38px;height:38px}#dock #dock-edit{align-self:stretch;padding:0 12px}#toast{bottom:134px}}
